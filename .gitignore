@@ -12,3 +12,4 @@ apps/web/.demo/
 apps/web/dist-demo/
 deploy/.env
 deploy/backups/
+.wrangler/
