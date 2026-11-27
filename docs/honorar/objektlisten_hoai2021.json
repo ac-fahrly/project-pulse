@@ -1,0 +1,3817 @@
+[
+{
+"anlage": "10.2",
+"group": "Wohnen",
+"object": "Behelfsbauten, vorübergehende Nutzung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.2",
+"group": "Wohnen",
+"object": "Einfache Wohnbauten, Gemeinschaftssanitär/-küche",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Wohnen",
+"object": "Einfamilien-/Wohnhäuser, Hausgruppen verdichtet",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Wohnen",
+"object": "Wohnheime, Gemeinschaftsunterkünfte, Jugendherbergen u. a.",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Offene Pausen-, Spielhallen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Studentenhäuser",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Schulen, durchschnittliche Planungsanforderungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Schulen hohe Anforderungen, Hochschulen, Akademien",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Hörsaal-, Kongresszentren",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Labor- oder Institutsgebäude",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Büro-, Verwaltungsgebäude",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Wirtschaftsgebäude, Bauhöfe",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Parlaments-, Gerichtsgebäude",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Bauten für den Strafvollzug",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Feuerwachen, Rettungsstationen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Sparkassen- oder Bankfilialen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Büchereien, Bibliotheken, Archive",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Liege- oder Wandelhallen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Kindergärten, Kinderhorte",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Jugendzentren, Jugendfreizeitstätten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Betreuungseinrichtungen, Altentagesstätten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Pflegeheime oder Bettenhäuser",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Unfall-, Sanitätswachen, Ambulatorien",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Therapie-/Rehabilitationseinrichtungen, Kur, Genesung",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Hilfskrankenhäuser",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Krankenhäuser Versorgungsstufe I oder II, besondere Zweckbestimmung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gesundheit/Betreuung",
+"object": "Krankenhäuser Versorgungsstufe III, Universitätskliniken",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Handel und Verkauf/Gastgewerbe",
+"object": "Einfache Verkaufslager, Verkaufsstände, Kioske",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Handel und Verkauf/Gastgewerbe",
+"object": "Ladenbauten, Discounter, Einkaufszentren, Märkte, Messehallen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Handel und Verkauf/Gastgewerbe",
+"object": "Gebäude für Gastronomie, Kantinen, Mensen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Handel und Verkauf/Gastgewerbe",
+"object": "Großküchen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Handel und Verkauf/Gastgewerbe",
+"object": "Pensionen, Hotels",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Freizeit/Sport",
+"object": "Einfache Tribünenbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Freizeit/Sport",
+"object": "Bootshäuser",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Freizeit/Sport",
+"object": "Turn- oder Sportgebäude",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Freizeit/Sport",
+"object": "Mehrzweckhallen, Hallenschwimmbäder, Großsportstätten",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Einfache landwirtschaftliche Gebäude (Feldscheunen, Einstellhallen)",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Landwirtschaftliche Betriebsgebäude, Stallanlagen",
+"zones": [
+"II",
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Gewächshäuser für die Produktion",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Einfache geschlossene eingeschossige Hallen, Werkstätten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Spezielle Lagergebäude (z. B. Kühlhäuser)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Werkstätten, Fertigungsgebäude Handwerk/Industrie",
+"zones": [
+"II",
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Gewerbe/Industrie/Landwirtschaft",
+"object": "Produktionsgebäude der Industrie",
+"zones": [
+"III",
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Offene Verbindungsgänge, Überdachungen, Carports",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Einfache Garagenbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Parkhäuser, Garagen, Tiefgaragen mit weiteren Nutzungsarten",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Bahnhöfe/Stationen verschiedener öffentlicher Verkehrsmittel",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Flughäfen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Infrastruktur",
+"object": "Energieversorgungszentralen, Kraftwerksgebäude, Großkraftwerke",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Pavillons für kulturelle Zwecke",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Bürger-, Gemeindezentren, Kultur-/Sakralbauten, Kirchen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Mehrzweckhallen für religiöse oder kulturelle Zwecke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Ausstellungsgebäude, Lichtspielhäuser",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Museen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Theater-, Opern-, Konzertgebäude",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.2",
+"group": "Kultur-/Sakralbauten",
+"object": "Studiogebäude für Rundfunk oder Fernsehen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "(keine Gruppe: Zonenbeschreibung am Listenanfang)",
+"object": "Einfachste Innenräume, vorübergehende Nutzung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "(keine Gruppe: Zonenbeschreibung am Listenanfang)",
+"object": "Innenräume geringe Planungsanforderung, einfache Qualität",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "(keine Gruppe: Zonenbeschreibung am Listenanfang)",
+"object": "Innenräume durchschnittliche Planungsanforderung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "(keine Gruppe: Zonenbeschreibung am Listenanfang)",
+"object": "Innenräume hohe Planungsanforderungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "(keine Gruppe: Zonenbeschreibung am Listenanfang)",
+"object": "Innenräume sehr hohe Planungsanforderungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Einfachste Räume ohne Einrichtung/vorübergehend",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Einfache Wohnräume, geringe Anforderungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Wohnräume durchschnittliche Anforderungen, serielle Einbauküchen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Wohnräume in Gemeinschaftsunterkünften oder Heimen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Wohnräume gehobener Anforderungen, individuell geplante Küchen/Bäder",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Dachgeschoßausbauten, Wintergärten",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Wohnen",
+"object": "Individuelle Wohnräume anspruchsvolle Gestaltung",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Einfache offene Hallen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Lager- oder Nebenräume, einfache Einrichtung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Gruppenräume (Kindergarten, Hort, Jugendzentrum u. a.)",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Klassenzimmer, Hörsäle, Seminarräume, Büchereien, Mensen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Aulen, Bildungszentren, Bibliotheken, Labore, Lehrküchen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Kongress-/Konferenz-/Seminar-/Tagungsbereiche",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Ausbildung/Wissenschaft/Forschung",
+"object": "Räume wissenschaftlicher Forschung, hohe Ansprüche",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Innere Verkehrsflächen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Post-, Kopier-, Putz-, Nebenräume ohne Einbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Büro-, Verwaltungs-, Aufenthaltsräume, Treppenhäuser, Wartehallen, Teeküchen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Räume sanitäre Anlagen, Werk-, Wirtschafts-, Technikräume",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Eingangshallen, Sitzungs-/Besprechungsräume, Kantinen, Sozialräume",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Kundenzentren, -ausstellungen, -präsentationen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Versammlungs-/Konferenzbereiche, Gerichtssäle, Führungskräftebereiche",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Büro/Verwaltung/Staat/Kommune",
+"object": "Geschäfts-, Versammlungs-, Konferenzräume anspruchsvoller Ausbau",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gesundheit/Betreuung",
+"object": "Offene Spiel- oder Wandelhallen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gesundheit/Betreuung",
+"object": "Einfache Ruhe- oder Nebenräume",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gesundheit/Betreuung",
+"object": "Sprech-, Betreuungs-, Patienten-, Heimzimmer, Sozialräume",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gesundheit/Betreuung",
+"object": "Behandlungs-/Betreuungsbereiche mit medizintechnischer Ausrüstung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gesundheit/Betreuung",
+"object": "Operations-, Kreißsäle, Röntgenräume",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Verkaufsstände, vorübergehende Nutzung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Kioske, Verkaufslager, Nebenräume einfach",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Durchschnittliche Laden- oder Gasträume, Einkaufsbereiche, Schnellgaststätten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Fachgeschäfte, Boutiquen, Showrooms, Lichtspieltheater, Großküchen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Messestände mit System- oder Modulbauteilen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Individuelle Messestände",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Gasträume, Sanitärbereiche gehobener Gestaltung (Restaurants, Bars, Cafés)",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Gast- oder Sanitärbereiche Pensionen/Hotels, durchschnittlich",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Handel/Gastgewerbe",
+"object": "Gast-, Informations-, Unterhaltungsbereiche Hotels, individuell",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Freizeit/Sport",
+"object": "Neben- oder Wirtschaftsräume in Sportanlagen oder Schwimmbädern",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Freizeit/Sport",
+"object": "Schwimmbäder, Fitness-, Wellness-, Saunaanlagen, Großsportstätten",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Freizeit/Sport",
+"object": "Sport-, Mehrzweck-, Stadthallen, Gymnastikräume, Tanzschulen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Einfache Hallen oder Werkstätten ohne fachspezifische Einrichtung, Pavillons",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Landwirtschaftliche Betriebsbereiche",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Gewerbebereiche, Werkstätten mit technischer/maschineller Einrichtung",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Umfassende Fabrikations- oder Produktionsanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Räume in Tiefgaragen, Unterführungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "10.3",
+"group": "Gewerbe/Industrie/Landwirtschaft/Verkehr",
+"object": "Gast- oder Betriebsbereiche in Flughäfen, Bahnhöfen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Kultur-/Sakralbauten",
+"object": "Kultur- oder Sakralbereiche, Kirchenräume",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Kultur-/Sakralbauten",
+"object": "Individuell gestaltete Ausstellungs-, Museums-, Theaterbereiche",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "10.3",
+"group": "Kultur-/Sakralbauten",
+"object": "Konzert- oder Theatersäle, Studioräume Rundfunk/Fernsehen/Theater",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "einfache Geländegestaltung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Einsaaten in der freien Landschaft",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Pflanzungen/Windschutzpflanzungen, sehr geringe oder geringe Anforderungen",
+"zones": [
+"I",
+"II"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Pflanzungen mit natur-/artenschutzrechtlichen Anforderungen (Kompensation)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Flächen Arten-/Biotopschutz, differenzierte Gestaltung oder Biotopverbund",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Naturnahe Gewässer- und Ufergestaltung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Geländegestaltung/Pflanzungen Deponien, Halden, Entnahmestellen",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Freiflächen einfacher Ausbau, kleinere Siedlungen, Einzelbauwerke, Aussiedlungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "11.2",
+"group": "In der freien Landschaft",
+"object": "Begleitgrün zu Objekten/Bauwerken, geringe oder durchschnittliche Anforderungen",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Grünverbindungen ohne besondere Ausstattung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Innerörtliche Grünzüge, Grünverbindungen mit besonderer Ausstattung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Freizeitparks und Parkanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Geländegestaltung ohne oder mit Abstützungen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Begleitgrün zu Objekten/Bauwerken, an Ortsrändern",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Schulgärten, naturkundliche Lehrpfade und -gebiete",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "In Stadt- und Ortslagen",
+"object": "Hausgärten und Gartenhöfe mit Repräsentationsansprüchen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Gebäudebegrünung",
+"object": "Terrassen- und Dachgärten",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Gebäudebegrünung",
+"object": "Bauwerksbegrünung vertikal/horizontal, hohe oder sehr hohe Anforderungen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Gebäudebegrünung",
+"object": "Innenbegrünung, hohe oder sehr hohe Anforderungen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Gebäudebegrünung",
+"object": "Innenhöfe, hohe oder sehr hohe Anforderungen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Ski- und Rodelhänge ohne oder mit technischer Ausstattung",
+"zones": [
+"I",
+"II"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Spielwiesen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Ballspiel-/Bolzplätze, geringe oder durchschnittliche Anforderungen",
+"zones": [
+"II",
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Sportanlagen in der Landschaft, Parcours, Wettkampfstrecken",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Kombinationsspielfelder, Sport-/Tennisplätze (Tenne, Kunststoff, Kunstrasen)",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Spielplätze",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Sportanlagen Typ A bis C oder Sportstadien",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Golfplätze mit besonderen natur-/artenschutzrechtlichen Anforderungen",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Freibäder mit besonderen Anforderungen, Schwimmteiche",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Spiel- und Sportanlagen",
+"object": "Schul- und Pausenhöfe mit Spiel- und Bewegungsangebot",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Sonderanlagen",
+"object": "Freilichtbühnen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Sonderanlagen",
+"object": "Zelt-, Camping-, Badeplätze, durchschnittliche/hohe Ausstattung, Kleingartenanlagen",
+"zones": [
+"III",
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Objekte",
+"object": "Friedhöfe, Ehrenmale, Gedenkstätten, hohe oder sehr hohe Ausstattung",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Objekte",
+"object": "Zoologische und botanische Gärten",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Objekte",
+"object": "Lärmschutzeinrichtungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "11.2",
+"group": "Objekte",
+"object": "Garten- und Hallenschauen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Objekte",
+"object": "Freiflächen historischer Anlagen, Park- und Gartendenkmale",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Sonstige Freianlagen",
+"object": "Freiflächen mit Bauwerksbezug, durchschnittliche Topographie/Ausstattung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "11.2",
+"group": "Sonstige Freianlagen",
+"object": "Freiflächen mit Bauwerksbezug, schwierige Topographie oder hohe Ausstattung",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "11.2",
+"group": "Sonstige Freianlagen",
+"object": "Fußgängerbereiche und Stadtplätze, hohe oder sehr hohe Ausstattungsintensität",
+"zones": [
+"IV",
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Zisternen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "einfache Gewinnungs-/Förderanlagen (Quellfassungen, Schachtbrunnen)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Tiefbrunnen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Brunnengalerien und Horizontalbrunnen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Leitungen für Wasser ohne Zwangspunkte",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Leitungen Wasser geringe Verknüpfungen, wenige Zwangspunkte",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Leitungen Wasser zahlreiche Verknüpfungen, mehrere Zwangspunkte",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "einfache Leitungsnetze für Wasser",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Leitungsnetze Wasser mehrere Verknüpfungen, eine Druckzone",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Leitungsnetze Wasser zahlreiche Verknüpfungen und Zwangspunkte",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "einfache Speicherung Wasser (Fertigbehälter, Feuerlöschbecken)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Speicherbehälter",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Speicherbehälter in Turmbauweise",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "einfache Wasseraufbereitung, mechanische Verfahren, Pumpwerke",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "Wasseraufbereitung physikalisch/chemisch, schwierige Pumpwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 1 Wasserversorgung",
+"object": "mehrstufige oder kombinierte Wasseraufbereitung",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Leitungen Abwasser ohne Zwangspunkte",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Leitungen Abwasser geringe Verknüpfungen, wenige Zwangspunkte",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Leitungen Abwasser zahlreiche Verknüpfungen und Zwangspunkte",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "einfache Leitungsnetze für Abwasser",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Leitungsnetze Abwasser mehrere Verknüpfungen und Zwangspunkte",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Leitungsnetze Abwasser zahlreiche Zwangspunkte",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Erdbecken als Regenrückhaltebecken",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Regenbecken, Kanalstauräume, geringe Verknüpfungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Regenbecken, Kanalstauräume zahlreiche Verknüpfungen, kombinierte Regenwasserbewirtschaftung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Schlammabsetzanlagen, Schlammpolder",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Schlammabsetzanlagen mit mechanischen Einrichtungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Schlammbehandlungsanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Schlammbehandlung mehrstufig oder kombiniert",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "industriell systematisierte Abwasserbehandlung, einfache Pumpwerke/Hebeanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Abwasserbehandlung gemeinsame aerobe Stabilisierung, Pumpwerke",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "Abwasserbehandlung, schwierige Pumpwerke/Hebeanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 2 Abwasserentsorgung",
+"object": "schwierige Abwasserbehandlungsanlagen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Berieselung, rohrlose Dränung, flächenhafter Erdbau",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Beregnung und Rohrdränung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Beregnung/Rohrdränung bei ungleichmäßigen Boden- und schwierigen Verhältnissen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Einzelgewässer gleichförmig ungegliedert ohne Zwangspunkte",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Einzelgewässer gleichförmig gegliedert, einige Zwangspunkte",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Einzelgewässer ungleichförmig ungegliedert, einige Zwangspunkte; Gewässersysteme",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Einzelgewässer ungleichförmig gegliedert, viele Zwangspunkte; Gewässersysteme",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Teiche bis 3 m Dammhöhe ohne Hochwasserentlastung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Teiche über 3 m Dammhöhe ohne HW-Entlastung; Teiche bis 3 m mit HW-Entlastung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Hochwasserrückhaltebecken/Talsperren bis 5 m Dammhöhe oder 100 000 m3",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Hochwasserrückhaltebecken/Talsperren 100 000 bis unter 5 000 000 m3",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Hochwasserrückhaltebecken/Talsperren über 5 000 000 m3",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Deich- und Dammbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Deich- und Dammbauten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "besonders schwierige Deich- und Dammbauten",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache Pumpanlagen, Pumpwerke und Schöpfwerke",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Pump- und Schöpfwerke, Siele",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Pump- und Schöpfwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache Durchlässe",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Durchlässe und Düker",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Durchlässe und Düker",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "besonders schwierige Durchlässe und Düker",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache feste Wehre",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "feste Wehre",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache bewegliche Wehre",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "bewegliche Wehre",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache Sperrwerke und Sperrtore",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Sperrwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Kleinwasserkraftanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Wasserkraftanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Wasserkraftanlagen (z. B. Pumpspeicherwerke, Kavernenkraftwerke)",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Fangedämme, Hochwasserwände",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Fangedämme, Hochwasserschutzwände in schwieriger Bauweise",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "eingeschwommene Senkkästen, schwierige Fangedämme, Wellenbrecher",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Bootsanlegestellen an stehenden Gewässern",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Bootsanlegestellen an fließenden Gewässern, einfache Lösch-/Ladestellen, einfache Kaimauern",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schiffslösch-/Ladestellen, Häfen mit hohen Belastungen, Kaimauern, Piers",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Anlege-/Lösch-/Ladestellen bei Tide oder Hochwasser, schwierige Kaimauern und Piers",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige schwimmende Schiffsanleger, bewegliche Verladebrücken",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache Uferbefestigungen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Uferwände und -mauern",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Uferwände und -mauern, Ufer-/Sohlensicherung an Wasserstraßen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schifffahrtskanäle mit Dalben, Leitwänden, einfache Bedingungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schifffahrtskanäle, schwierige Bedingungen in Dammstrecken, mit Kreuzungsbauwerken",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Kanalbrücken",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "einfache Schiffsschleusen, Bootsschleusen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schiffsschleusen bei geringen Hubhöhen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schiffsschleusen bei großen Hubhöhen und Sparschleusen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schiffshebewerke",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Werftanlagen, einfache Docks",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "schwierige Docks",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 3 Wasserbau",
+"object": "Schwimmdocks",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Transportleitungen (Fernwärme, wassergefährdende Flüssigkeiten, Gase) ohne Zwangspunkte",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Transportleitungen, geringe Verknüpfungen, wenige Zwangspunkte",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Transportleitungen, zahlreiche Verknüpfungen oder Zwangspunkte",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Transportleitungen, zahlreiche Verknüpfungen und Zwangspunkte",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "industriell vorgefertigte einstufige Leichtflüssigkeitsabscheider",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "einstufige Leichtflüssigkeitsabscheider",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "mehrstufige Leichtflüssigkeitsabscheider",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Leerrohrnetze mit wenigen Verknüpfungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Leerrohrnetze mit zahlreichen Verknüpfungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "handelsübliche Fertigbehälter für Tankanlagen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Pumpzentralen für Tankanlagen in Ortbetonbauweise",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 4 Ver- und Entsorgung mit Gasen, Energieträgern, Feststoffen, wassergefährdenden Flüssigkeiten",
+"object": "Lagerung wassergefährdender Flüssigkeiten, einfache Fälle",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Zwischenlager/Sammelstellen/Umladestationen offener Bauart ohne Zusatzeinrichtungen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Zwischenlager/Sammelstellen offener Bauart mit einfachen Zusatzeinrichtungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Zwischenlager/Sammelstellen offener Bauart mit schwierigen Zusatzeinrichtungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "einfache einstufige Aufbereitungsanlagen für Wertstoffe",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Aufbereitungsanlagen für Wertstoffe",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "mehrstufige Aufbereitungsanlagen für Wertstoffe",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "einfache Bauschuttaufbereitungsanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Bauschuttaufbereitungsanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Bauschuttdeponien ohne besondere Einrichtungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Bauschuttdeponien",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Pflanzenabfall-Kompostierung ohne besondere Einrichtungen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Biomüll-/Pflanzenabfall-Kompostierungsanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Kompostwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Hausmüll- und Monodeponien",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Hausmüll-/Monodeponien mit schwierigen technischen Anforderungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Konditionierung von Sonderabfällen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Verbrennungsanlagen, Pyrolyseanlagen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Sonderabfalldeponien",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Anlagen für Untertagedeponien",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Behälterdeponien",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Abdichtung von Altablagerungen und kontaminierten Standorten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Abdichtung Altablagerungen/kontaminierte Standorte, schwierige technische Anforderungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "Behandlung kontaminierter Böden einschließlich Bodenluft",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "einfache Grundwasserdekontaminierungsanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 5 Abfallentsorgung",
+"object": "komplexe Grundwasserdekontaminierungsanlagen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Lärmschutzwälle (ohne Geländegestaltung)",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "einfache Lärmschutzanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Lärmschutzanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Lärmschutzanlagen in schwieriger städtebaulicher Situation",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "gerade Einfeldbrücken einfacher Bauart",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Einfeldbrücken",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "einfache Mehrfeld- und Bogenbrücken",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "schwierige Einfeld-, Mehrfeld- und Bogenbrücken",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "schwierige längs vorgespannte Stahlverbundkonstruktionen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "besonders schwierige Brücken",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Tunnel- und Trogbauwerke",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "schwierige Tunnel- und Trogbauwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "besonders schwierige Tunnel- und Trogbauwerke",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "Untergrundbahnhöfe",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "schwierige Untergrundbahnhöfe",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 6 Konstruktive Ingenieurbauwerke für Verkehrsanlagen",
+"object": "besonders schwierige Untergrundbahnhöfe und Kreuzungsbahnhöfe",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "einfache Schornsteine",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Schornsteine",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "schwierige Schornsteine",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "besonders schwierige Schornsteine",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "einfache Masten und Türme ohne Aufbauten",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Masten und Türme ohne Aufbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Masten und Türme mit Aufbauten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Masten und Türme mit Aufbauten und Betriebsgeschoss",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Masten und Türme mit Aufbauten, Betriebsgeschoss, Publikumseinrichtungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "einfache Kühltürme",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Kühltürme",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "schwierige Kühltürme",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Versorgungsbauwerke/Schutzrohre, sehr einfache Fälle ohne Zwangspunkte",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Versorgungsbauwerke/Schutzrohre mit Schächten, wenige Zwangspunkte",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Versorgungsbauwerke mit Schächten unter beengten Verhältnissen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Versorgungsbauwerke mit Schächten, schwierige Fälle für mehrere Medien",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "flach gegründete, einzeln stehende Silos ohne Anbauten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "einzeln stehende Silos mit einfachen Anbauten, Gruppenbauweise",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Silos mit zusammengefügten Zellenblöcken und Anbauten",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "schwierige Windkraftanlagen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "unverankerte Stützbauwerke, geringe Geländesprünge ohne Verkehrsbelastung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "unverankerte Stützbauwerke, hohe Geländesprünge mit Verkehrsbelastung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Stützbauwerke mit Verankerung oder unverankert, schwierige Verhältnisse",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Stützbauwerke mit Verankerung und schwierigen Verhältnissen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Stützbauwerke mit Verankerung und ungewöhnlich schwierigen Randbedingungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Schlitz- und Bohrpfahlwände, Trägerbohlwände",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "einfache Traggerüste und andere einfache Gerüste",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "Traggerüste und andere Gerüste",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "sehr schwierige Gerüste, sehr hohe/weit gespannte Traggerüste, verschiebliche Gerüste",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "eigenständige Tiefgaragen, einfache Schacht-/Kavernenbauwerke, einfache Stollenbauten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "schwierige Tiefgaragen, Schacht-/Kavernenbauwerke, Stollenbauwerke",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "12.2",
+"group": "Gruppe 7 Sonstige Einzelbauwerke",
+"object": "besonders schwierige Schacht- und Kavernenbauwerke",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Außerörtliche Straßen",
+"object": "ohne besondere Zwangspunkte oder im wenig bewegten Gelände",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Außerörtliche Straßen",
+"object": "mit besonderen Zwangspunkten oder in bewegtem Gelände",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Außerörtliche Straßen",
+"object": "mit vielen besonderen Zwangspunkten oder in stark bewegtem Gelände",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Außerörtliche Straßen",
+"object": "im Gebirge",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Innerörtliche Straßen und Plätze",
+"object": "Anlieger- und Sammelstraßen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Innerörtliche Straßen und Plätze",
+"object": "sonstige innerörtliche Straßen, normale verkehrstechnische Anforderungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Innerörtliche Straßen und Plätze",
+"object": "sonstige innerörtliche Straßen, hohe verkehrstechnische Anforderungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Innerörtliche Straßen und Plätze",
+"object": "sonstige innerörtliche Straßen, sehr hohe verkehrstechnische Anforderungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Wege",
+"object": "im ebenen Gelände mit einfachen Entwässerungsverhältnissen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Wege",
+"object": "im bewegten Gelände mit einfachen Baugrund- und Entwässerungsverhältnissen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Wege",
+"object": "im bewegten Gelände mit schwierigen Baugrund- und Entwässerungsverhältnissen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "einfache Verkehrsflächen, Plätze außerorts",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "innerörtliche Parkplätze",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "verkehrsberuhigte Bereiche, normale städtebauliche Anforderungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "verkehrsberuhigte Bereiche, hohe städtebauliche Anforderungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "Flächen für Güterumschlag Straße zu Straße",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Plätze, Verkehrsflächen",
+"object": "Flächen für Güterumschlag im kombinierten Ladeverkehr",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Tankstellen, Rastanlagen",
+"object": "mit normalen verkehrstechnischen Anforderungen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Tankstellen, Rastanlagen",
+"object": "mit hohen verkehrstechnischen Anforderungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "einfach höhengleich",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "schwierig höhengleich",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "sehr schwierig höhengleich",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "einfach höhenungleich",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "schwierig höhenungleich",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "a) Anlagen des Straßenverkehrs / Knotenpunkte",
+"object": "sehr schwierig höhenungleich",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis und Bahnsteiganlagen der freien Strecke",
+"object": "ohne Weichen und Kreuzungen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis und Bahnsteiganlagen der freien Strecke",
+"object": "ohne besondere Zwangspunkte oder in wenig bewegtem Gelände",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis und Bahnsteiganlagen der freien Strecke",
+"object": "mit besonderen Zwangspunkten oder in bewegtem Gelände",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis und Bahnsteiganlagen der freien Strecke",
+"object": "mit vielen Zwangspunkten oder in stark bewegtem Gelände",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis- und Bahnsteiganlagen der Bahnhöfe",
+"object": "mit einfachen Spurplänen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis- und Bahnsteiganlagen der Bahnhöfe",
+"object": "mit schwierigen Spurplänen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "b) Anlagen des Schienenverkehrs / Gleis- und Bahnsteiganlagen der Bahnhöfe",
+"object": "mit sehr schwierigen Spurplänen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "13.2",
+"group": "c) Anlagen des Flugverkehrs",
+"object": "einfache Verkehrsflächen für Landeplätze, Segelfluggelände",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "13.2",
+"group": "c) Anlagen des Flugverkehrs",
+"object": "schwierige Verkehrsflächen für Landeplätze, einfache Verkehrsflächen für Flughäfen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "13.2",
+"group": "c) Anlagen des Flugverkehrs",
+"object": "schwierige Verkehrsflächen für Flughäfen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Bewertungsmerkmale zur Ermittlung der Honorarzone",
+"object": "Tragwerke sehr geringer Schwierigkeitsgrad (einfache statisch bestimmte ebene Tragwerke)",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "14.2",
+"group": "Bewertungsmerkmale zur Ermittlung der Honorarzone",
+"object": "Tragwerke geringer Schwierigkeitsgrad (statisch bestimmte ebene Tragwerke, gebräuchliche Bauarten)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Bewertungsmerkmale zur Ermittlung der Honorarzone",
+"object": "Tragwerke durchschnittlicher Schwierigkeitsgrad (schwierige statisch bestimmte/unbestimmte ebene Tragwerke)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Bewertungsmerkmale zur Ermittlung der Honorarzone",
+"object": "Tragwerke hoher Schwierigkeitsgrad (statisch/konstruktiv schwierige Tragwerke)",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Bewertungsmerkmale zur Ermittlung der Honorarzone",
+"object": "Tragwerke sehr hoher Schwierigkeitsgrad (ungewöhnlich schwierige Tragwerke)",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Stützwände, Verbau",
+"object": "unverankerte Stützwände bis 2 m Geländesprung, einfache Verhältnisse",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "14.2",
+"group": "Stützwände, Verbau",
+"object": "Sicherung Geländesprünge bis 4 m ohne Rückverankerung, einfache Verhältnisse",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Stützwände, Verbau",
+"object": "Sicherung Geländesprünge schwierige Verhältnisse oder einfache Rückverankerung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Stützwände, Verbau",
+"object": "schwierige verankerte Stützwände, Baugrubenverbauten, Uferwände",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Stützwände, Verbau",
+"object": "Baugrubenverbauten mit ungewöhnlich schwierigen Randbedingungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Gründung",
+"object": "Flachgründungen einfacher Art",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Gründung",
+"object": "Flachgründungen und Pfahlgründungen mit durchschnittlichem Schwierigkeitsgrad",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Gründung",
+"object": "schwierige Flachgründungen, schwierige Pfahlgründungen, besondere Gründungsverfahren, Unterfahrungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Mauerwerk",
+"object": "Mauerwerksbauten mit durchgehenden tragenden Wänden ohne Nachweis horizontaler Aussteifung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Mauerwerk",
+"object": "Tragwerke mit Abfangung der tragenden bzw. aussteifenden Wände",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Mauerwerk",
+"object": "Konstruktionen mit Mauerwerk nach Eignungsprüfung (Ingenieurmauerwerk)",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Gewölbe",
+"object": "einfache Gewölbe",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Gewölbe",
+"object": "schwierige Gewölbe und Gewölbereihen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "Deckenkonstruktionen einfacher Schwierigkeitsgrad, vorwiegend ruhende Flächenlasten",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "Deckenkonstruktionen durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schiefwinklige Einfeldplatten",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schiefwinklige Mehrfeldplatten",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schiefwinklig gelagerte oder gekrümmte Träger",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schiefwinklig gelagerte, gekrümmte Träger",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "Trägerroste und orthotrope Platten, durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schwierige Trägerroste und schwierige orthotrope Platten",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "Flächentragwerke (Platten, Scheiben) durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "schwierige Flächentragwerke (Platten, Scheiben, Faltwerke, Schalen)",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Deckenkonstruktionen, Flächentragwerke",
+"object": "einfache Faltwerke ohne Vorspannung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Verbund-Konstruktionen",
+"object": "einfache Verbundkonstruktionen (ohne Kriechen/Schwinden)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Verbund-Konstruktionen",
+"object": "Verbundkonstruktionen mittlerer Schwierigkeit",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Verbund-Konstruktionen",
+"object": "Verbundkonstruktionen mit Vorspannung",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Rahmen- und Skelettbauten",
+"object": "ausgesteifte Skelettbauten",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Rahmen- und Skelettbauten",
+"object": "schwierige Rahmen-/Skelettbauten, turmartige Bauten (besondere Berechnungsverfahren)",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Rahmen- und Skelettbauten",
+"object": "einfache Rahmentragwerke ohne Vorspannung und Gesamtstabilitätsuntersuchung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Rahmen- und Skelettbauten",
+"object": "Rahmentragwerke durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Rahmen- und Skelettbauten",
+"object": "schwierige Rahmentragwerke mit Vorspannung und Stabilitätsuntersuchungen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Räumliche Stabwerke",
+"object": "räumliche Stabwerke durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Räumliche Stabwerke",
+"object": "schwierige räumliche Stabwerke",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Seilverspannte Konstruktionen",
+"object": "einfache seilverspannte Konstruktionen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Seilverspannte Konstruktionen",
+"object": "seilverspannte Konstruktionen durchschnittlicher bis sehr hoher Schwierigkeitsgrad",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Konstruktionen mit Schwingungsbeanspruchung",
+"object": "Tragwerke mit einfachen Schwingungsuntersuchungen",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Konstruktionen mit Schwingungsbeanspruchung",
+"object": "Tragwerke mit Schwingungsuntersuchungen durchschnittlicher bis sehr hoher Schwierigkeitsgrad",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Besondere Berechnungsmethoden",
+"object": "schwierige Tragwerke mit Schnittgrößen nach Theorie II. Ordnung",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Besondere Berechnungsmethoden",
+"object": "ungewöhnlich schwierige Tragwerke mit Theorie II. Ordnung",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Besondere Berechnungsmethoden",
+"object": "schwierige Tragwerke in neuen Bauarten",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Besondere Berechnungsmethoden",
+"object": "Standsicherheitsnachweis nur mit modellstatischen Untersuchungen oder finiten Elementen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Besondere Berechnungsmethoden",
+"object": "Nachgiebigkeit der Verbindungsmittel bei der Schnittkraftermittlung zu berücksichtigen",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Spannbeton",
+"object": "einfache, statisch bestimmte, zwängungsfrei gelagerte vorgespannte Konstruktionen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "14.2",
+"group": "Spannbeton",
+"object": "vorgespannte Konstruktionen durchschnittlicher Schwierigkeitsgrad",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Spannbeton",
+"object": "vorgespannte Konstruktionen hoher bis sehr hoher Schwierigkeitsgrad",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "14.2",
+"group": "Trag-Gerüste",
+"object": "einfache Traggerüste und andere einfache Gerüste für Ingenieurbauwerke",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "14.2",
+"group": "Trag-Gerüste",
+"object": "schwierige Traggerüste und andere schwierige Gerüste",
+"zones": [
+"IV"
+]
+},
+{
+"anlage": "14.2",
+"group": "Trag-Gerüste",
+"object": "sehr schwierige Traggerüste (z. B. weit gespannte oder hohe Traggerüste)",
+"zones": [
+"V"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 1 Abwasser-, Wasser- oder Gasanlagen",
+"object": "Anlagen mit kurzen einfachen Netzen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 1 Abwasser-, Wasser- oder Gasanlagen",
+"object": "Abwasser-/Wasser-/Gas-/sanitärtechnische Anlagen mit verzweigten Netzen, Trinkwasserzirkulation, Hebe-/Druckerhöhungsanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 1 Abwasser-, Wasser- oder Gasanlagen",
+"object": "Abwasserreinigung/Wasserbehandlung, besondere hygienische Anforderungen, Gasdruckregler, mehrstufige Leichtflüssigkeitsabscheider",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 2 Wärmeversorgungsanlagen",
+"object": "Einzelheizgeräte, Etagenheizung",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 2 Wärmeversorgungsanlagen",
+"object": "Gebäudeheizungsanlagen mono-/bivalent, Flächenheizungen, Hausstationen, verzweigte Netze",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 2 Wärmeversorgungsanlagen",
+"object": "multivalente Systeme, Kraft-Wärme-Kopplung, Dampf-/Heißwasseranlagen, Deckenstrahlheizungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 3 Lufttechnische Anlagen",
+"object": "Einzelabluftanlagen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 3 Lufttechnische Anlagen",
+"object": "Lüftungsanlagen mit einer thermodynamischen Luftbehandlungsfunktion, Druckbelüftung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 3 Lufttechnische Anlagen",
+"object": "Lüftungsanlagen mit mindestens zwei Luftbehandlungsfunktionen, Klimaanlagen, Kälteerzeugung, Rückkühlanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 4 Starkstromanlagen",
+"object": "Niederspannungsanlagen bis zwei Verteilungsebenen, Beleuchtung, Erdungsanlagen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 4 Starkstromanlagen",
+"object": "Kompakt-Transformatorenstationen, Eigenstromerzeugung, Niederspannung bis drei Verteilebenen, Außenbeleuchtung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 4 Starkstromanlagen",
+"object": "Hoch-/Mittelspannungsanlagen, Notstrom, Niederspannung ab vier Verteilebenen, Lichtsimulation",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 4 Starkstromanlagen",
+"object": "Blitzschutzanlagen mit besonderen Anforderungen (Kliniken, Hochhäuser, Rechenzentren)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 5 Fernmelde- oder informationstechnische Anlagen",
+"object": "einfache Fernmeldeinstallationen mit einzelnen Endgeräten",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 5 Fernmelde- oder informationstechnische Anlagen",
+"object": "Fernmelde-/informationstechnische Anlagen, soweit nicht in Zone I oder III genannt",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 5 Fernmelde- oder informationstechnische Anlagen",
+"object": "Fernmelde-/informationstechnische Anlagen mit besonderen Anforderungen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 6 Förderanlagen",
+"object": "einzelne Standardaufzüge, Kleingüteraufzüge, Hebebühnen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 6 Förderanlagen",
+"object": "Aufzugsanlagen, Fahrtreppen, Krananlagen, Ladebrücken, Stetigförderanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 6 Förderanlagen",
+"object": "Aufzugsanlagen mit besonderen Anforderungen, Fassadenaufzüge, Transportanlagen mit mehr als zwei Stellen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Küchentechnische Geräte, z. B. für Teeküchen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Küchentechnische Anlagen mittlerer Größe, Aufwärmküchen, Speise-/Getränkeaufbereitung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Großküchen, Produktionsküchen, Gewerbekälte, große Kühlräume",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Wäscherei- oder Reinigungsgeräte, z. B. Gemeinschaftswaschküchen",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Wäscherei- oder Reinigungsanlagen, z. B. Waschsalons",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Wäscherei- oder Reinigungsanlagen, z. B. chemische oder physikalische Einrichtungen für Großbetriebe",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Medizin-/labortechnische Anlagen, Einzelpraxen Allgemeinmedizin",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Medizin-/labortechnische Anlagen, Gruppenpraxen, Fachpraxen, Pflege, Schulen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Medizin-/labortechnische Anlagen, Kliniken, Institute, Laboratorien, Fertigungsbetriebe",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Feuerlöschgeräte, z. B. Handfeuerlöscher",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Feuerlöschanlagen, manuell betätigt",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Feuerlöschanlagen, selbsttätig auslösend",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Entsorgungsanlagen, z. B. Abwurfanlagen für Abfall oder Wäsche",
+"zones": [
+"I"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Entsorgungsanlagen, zentrale Entsorgung Wäsche/Abfall, zentrale Staubsauganlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Bühnentechnische Anlagen für Klein- oder Mittelbühnen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Bühnentechnische Anlagen für Großbühnen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Medienversorgungsanlagen (medizinische/technische Gase, Flüssigkeiten, Vakuum)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Badetechnische Anlagen (Aufbereitung, Wellenerzeugung, höhenverstellbare Zwischenböden)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Prozesswärme-, Prozesskälte-, Prozessluftanlagen (z. B. Vakuumanlagen, Prüfstände, Windkanäle)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Technische Anlagen für Tankstellen, Fahrzeugwaschanlagen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Lagertechnische Anlagen (z. B. Regalbediengeräte, automatische Warentransportanlagen)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Taumittelsprühanlagen oder Enteisungsanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.1 Nutzungsspezifische Anlagen",
+"object": "Stationäre Enteisungsanlagen für Großanlagen (z. B. Flughäfen)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen der Wasseraufbereitung (z. B. Belüftung, Enteisenung)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen der Wasseraufbereitung (z. B. Membranfiltration, Ozonierung)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen der Abwasserreinigung (z. B. gemeinsame aerobe Stabilisierung)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen der Abwasserreinigung (z. B. mehrstufige Anlagen)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Schlammbehandlungsanlagen (z. B. Schlammabsetzanlagen mit mechanischen Einrichtungen)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Anlagen für mehrstufige oder kombinierte Schlammbehandlung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen der Abwasserableitung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen der Abwasserableitung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen der Wassergewinnung, -förderung, -speicherung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen der Wassergewinnung, -förderung, -speicherung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Regenwasserbehandlungsanlagen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Anlagen für Grundwasserdekontaminierung",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "komplexe Technische Anlagen für Grundwasserdekontaminierung",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen Ver-/Entsorgung mit Gasen (z. B. Odorieranlage)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen Ver-/Entsorgung mit Feststoffen",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen Ver-/Entsorgung mit Feststoffen",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "einfache Technische Anlagen der Abfallentsorgung (z. B. Kompostwerke, Sonderabfall-Konditionierung)",
+"zones": [
+"II"
+]
+},
+{
+"anlage": "15.2",
+"group": "7.2 Verfahrenstechnische Anlagen",
+"object": "Technische Anlagen der Abfallentsorgung (z. B. Verbrennungs-, Pyrolyseanlagen)",
+"zones": [
+"III"
+]
+},
+{
+"anlage": "15.2",
+"group": "Anlagengruppe 8 Gebäudeautomation",
+"object": "herstellerneutrale Gebäudeautomation oder Systemintegration übergreifend",
+"zones": [
+"III"
+]
+}
+]

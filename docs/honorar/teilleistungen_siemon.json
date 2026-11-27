@@ -1,0 +1,2464 @@
+[
+ {
+  "anlage": "1.1",
+  "lb": "Gebäude",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung auf Grundlage der Vorgaben oder der Bedarfsplanung des Auftraggebers",
+      "p": 0.75
+     },
+     {
+      "k": "b",
+      "t": "Ortsbesichtigung",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Beraten zum gesamten Leistungs- und Untersuchungsbedarf",
+      "p": 0.75
+     },
+     {
+      "k": "d",
+      "t": "Formulieren der Entscheidungshilfen für die Auswahl anderer an der Planung fachlich Beteiligter",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen, Abstimmen der Leistungen mit den fachlich an der Planung Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "b",
+      "t": "Abstimmen der Zielvorstellungen, Hinweisen auf Zielkonflikte",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Erarbeiten der Vorplanung, Untersuchen, Darstellen und Bewerten von Varianten nach gleichen Anforderungen, Zeichnungen im Maßstab nach Art und Größe des Objekts",
+      "p": 3.0
+     },
+     {
+      "k": "d",
+      "t": "Klären und Erläutern der wesentlichen Zusammenhänge, Vorgaben und Bedingungen (z.B. städtebauliche, gestalterische, funktionale, technische, wirtschaftliche, ökologische, bauphysikalische, energiewirtschaftliche, soziale, öffentlich-rechtliche)",
+      "p": 0.85
+     },
+     {
+      "k": "e",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten sowie Koordination und Integration von deren Leistungen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Vorverhandlungen über die Genehmigungsfähigkeit",
+      "p": 0.3
+     },
+     {
+      "k": "g",
+      "t": "Kostenschätzung nach DIN 276, Vergleich mit den finanziellen Rahmenbedingungen",
+      "p": 1.0
+     },
+     {
+      "k": "h",
+      "t": "Erstellen eines Terminplans mit den wesentlichen Vorgängen des Planungs- und Bauablaufs",
+      "p": 0.5
+     },
+     {
+      "k": "i",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 7.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Entwurfsplanung, unter weiterer Berücksichtigung der wesentlichen Zusammenhänge, Vorgaben und Bedingungen (z.B. städtebauliche, gestalterische, funktionale, technische, wirtschaftliche, ökologische, soziale, öffentlich-rechtliche) auf Grundlage der Vorplanung und als Grundlage für die weiteren Leistungsphasen und die erforderlichen öffentlich-rechtlichen Genehmigungen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter. Zeichnungen nach Art und Größe des Objekts im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen, z.B. bei Gebäuden im Maßstab 1:100, z.B. bei Innenräumen im Maßstab 1:50 bis 1:20",
+      "p": 11.0
+     },
+     {
+      "k": "b",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten sowie Koordination und Integration von deren Leistungen",
+      "p": 1.15
+     },
+     {
+      "k": "c",
+      "t": "Objektbeschreibung",
+      "p": 0.4
+     },
+     {
+      "k": "d",
+      "t": "Verhandlungen über die Genehmigungsfähigkeit",
+      "p": 0.2
+     },
+     {
+      "k": "e",
+      "t": "Kostenberechnung nach DIN 276 und Vergleich mit der Kostenschätzung",
+      "p": 1.25
+     },
+     {
+      "k": "f",
+      "t": "Fortschreiben des Terminplans",
+      "p": 0.35
+     },
+     {
+      "k": "g",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.65
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Vorlagen und Nachweise für öffentlich-rechtliche Genehmigungen oder Zustimmungen einschließlich der Anträge auf Ausnahmen und Befreiungen, sowie notwendiger Verhandlungen mit Behörden unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 2.5
+     },
+     {
+      "k": "b",
+      "t": "Einreichen der Vorlagen",
+      "p": 0.25
+     },
+     {
+      "k": "c",
+      "t": "Ergänzen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 3.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung mit allen für die Ausführung notwendigen Einzelangaben (zeichnerisch und textlich) auf Grundlage der Entwurfs- und Genehmigungsplanung bis zur ausführungsreifen Lösung, als Grundlage für die weiteren Leistungsphasen",
+      "p": 10.0
+     },
+     {
+      "k": "b",
+      "t": "Ausführungs-, Detail- und Konstruktionszeichnungen nach Art und Größe des Objekts im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen, z.B. bei Gebäuden im Maßstab 1:50 bis 1:1, z.B. bei Innenräumen im Maßstab 1:20 bis 1:1",
+      "p": 9.5
+     },
+     {
+      "k": "c",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten, sowie Koordination und Integration von deren Leistungen",
+      "p": 3.0
+     },
+     {
+      "k": "d",
+      "t": "Fortschreiben des Terminplans",
+      "p": 0.85
+     },
+     {
+      "k": "e",
+      "t": "Fortschreiben der Ausführungsplanung aufgrund der gewerkeorientierten Bearbeitung während der Objektausführung",
+      "p": 0.4
+     },
+     {
+      "k": "f",
+      "t": "Überprüfen erforderlicher Montagepläne der vom Objektplaner geplanten Baukonstruktionen und baukonstruktiven Einbauten auf Übereinstimmung mit der Ausführungsplanung",
+      "p": 1.25
+     }
+    ],
+    "gesamt": 25.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufstellen eines Vergabeterminplans",
+      "p": 0.2
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen von Leistungsbeschreibungen mit Leistungsverzeichnissen nach Leistungsbereichen, Ermitteln und Zusammenstellen von Mengen auf Grundlage der Ausführungsplanung unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 7.6
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Koordinieren der Schnittstellen zu den Leistungsbeschreibungen der an der Planung fachlich Beteiligten",
+      "p": 0.35
+     },
+     {
+      "k": "d",
+      "t": "Ermitteln der Kosten auf Grundlage vom Planer bepreister Leistungsverzeichnisse",
+      "p": 1.5
+     },
+     {
+      "k": "e",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vergabeunterlagen für alle Leistungsbereiche",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 10.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Koordinieren der Vergaben der Fachplaner",
+      "p": 0.25
+     },
+     {
+      "k": "b",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Prüfen und Werten der Angebote einschließlich Aufstellen eines Preisspiegels nach Einzelpositionen oder Teilleistungen, Prüfen und Werten der Angebote zusätzlicher und geänderter Leistungen der ausführenden Unternehmen und der Angemessenheit der Preise",
+      "p": 2.0
+     },
+     {
+      "k": "d",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Erstellen der Vergabevorschläge, Dokumentation des Vergabeverfahrens",
+      "p": 0.8
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vertragsunterlagen für alle Leistungsbereiche",
+      "p": 0.1
+     },
+     {
+      "k": "g",
+      "t": "Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen oder der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken bei der Auftragserteilung",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 4.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Überwachen der Ausführung des Objektes auf Übereinstimmung mit der öffentlich-rechtlichen Genehmigung oder Zustimmung, den Verträgen mit ausführenden Unternehmen, den Ausführungsunterlagen, den einschlägigen Vorschriften sowie mit den allgemein anerkannten Regeln der Technik",
+      "p": 18.0
+     },
+     {
+      "k": "b",
+      "t": "Überwachen der Ausführung von Tragwerken mit sehr geringen und geringen Planungsanforderungen auf Übereinstimmung mit dem Standsicherheitsnachweis",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Koordinieren der an der Objektüberwachung fachlich Beteiligten",
+      "p": 1.5
+     },
+     {
+      "k": "d",
+      "t": "Aufstellen, Fortschreiben und Überwachen eines Terminplans (Balkendiagramm)",
+      "p": 1.6
+     },
+     {
+      "k": "e",
+      "t": "Dokumentation des Bauablaufs (z.B. Bautagebuch)",
+      "p": 0.75
+     },
+     {
+      "k": "f",
+      "t": "Gemeinsames Aufmaß mit den ausführenden Unternehmen",
+      "p": 1.0
+     },
+     {
+      "k": "g",
+      "t": "Rechnungsprüfung einschließlich Prüfen der Aufmaße der bauausführenden Unternehmen",
+      "p": 3.75
+     },
+     {
+      "k": "h",
+      "t": "Vergleich der Ergebnisse der Rechnungsprüfungen mit den Auftragssummen einschließlich Nachträgen",
+      "p": 0.25
+     },
+     {
+      "k": "i",
+      "t": "Kostenkontrolle durch Überprüfen der Leistungsabrechnung der bauausführenden Unternehmen im Vergleich zu den Vertragspreisen",
+      "p": 0.85
+     },
+     {
+      "k": "j",
+      "t": "Kostenfeststellung, z.B. nach DIN 276",
+      "p": 1.0
+     },
+     {
+      "k": "k",
+      "t": "Organisation der Abnahme der Bauleistungen unter Mitwirkung anderer an der Planung und Objektüberwachung fachlich Beteiligter, Feststellung von Mängeln, Abnahmeempfehlung für den Auftraggeber",
+      "p": 1.5
+     },
+     {
+      "k": "l",
+      "t": "Antrag auf öffentlich-rechtliche Abnahmen und Teilnahme daran",
+      "p": 0.1
+     },
+     {
+      "k": "m",
+      "t": "Systematische Zusammenstellung der Dokumentation, zeichnerischen Darstellungen und rechnerischen Ergebnisse des Objekts",
+      "p": 0.25
+     },
+     {
+      "k": "n",
+      "t": "Übergabe des Objekts",
+      "p": 0.25
+     },
+     {
+      "k": "o",
+      "t": "Auflisten der Verjährungsfristen für Mängelansprüche",
+      "p": 0.1
+     },
+     {
+      "k": "p",
+      "t": "Überwachen der Beseitigung der bei der Abnahme festgestellten Mängel",
+      "p": 1.0
+     }
+    ],
+    "gesamt": 32.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.8
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.2",
+  "lb": "Innenräume",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung auf Grundlage der Vorgaben oder der Bedarfsplanung des Auftraggebers",
+      "p": 0.75
+     },
+     {
+      "k": "b",
+      "t": "Ortsbesichtigung",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Beraten zum gesamten Leistungs- und Untersuchungsbedarf",
+      "p": 0.75
+     },
+     {
+      "k": "d",
+      "t": "Formulieren der Entscheidungshilfen für die Auswahl anderer an der Planung fachlich Beteiligter",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen, Abstimmen der Leistungen mit den fachlich an der Planung Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "b",
+      "t": "Abstimmen der Zielvorstellungen, Hinweisen auf Zielkonflikte",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Erarbeiten der Vorplanung, Untersuchen, Darstellen und Bewerten von Varianten nach gleichen Anforderungen, Zeichnungen im Maßstab nach Art und Größe des Objekts",
+      "p": 3.25
+     },
+     {
+      "k": "d",
+      "t": "Klären und Erläutern der wesentlichen Zusammenhänge, Vorgaben und Bedingungen (z.B. städtebauliche, gestalterische, funktionale, technische, wirtschaftliche, ökologische, bauphysikalische, energiewirtschaftliche, soziale, öffentlich-rechtliche)",
+      "p": 1.0
+     },
+     {
+      "k": "e",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten sowie Koordination und Integration von deren Leistungen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Vorverhandlungen über die Genehmigungsfähigkeit",
+      "p": 0.25
+     },
+     {
+      "k": "g",
+      "t": "Kostenschätzung nach DIN 276, Vergleich mit den finanziellen Rahmenbedingungen",
+      "p": 0.9
+     },
+     {
+      "k": "h",
+      "t": "Erstellen eines Terminplans mit den wesentlichen Vorgängen des Planungs- und Bauablaufs",
+      "p": 0.25
+     },
+     {
+      "k": "i",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 7.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Entwurfsplanung, unter weiterer Berücksichtigung der wesentlichen Zusammenhänge, Vorgaben und Bedingungen (z.B. städtebauliche, gestalterische, funktionale, technische, wirtschaftliche, ökologische, soziale, öffentlich-rechtliche) auf Grundlage der Vorplanung und als Grundlage für die weiteren Leistungsphasen und die erforderlichen öffentlich-rechtlichen Genehmigungen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter. Zeichnungen nach Art und Größe des Objekts im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen, z.B. bei Gebäuden im Maßstab 1:100, z.B. bei Innenräumen im Maßstab 1:50 bis 1:20",
+      "p": 11.0
+     },
+     {
+      "k": "b",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten sowie Koordination und Integration von deren Leistungen",
+      "p": 1.5
+     },
+     {
+      "k": "c",
+      "t": "Objektbeschreibung",
+      "p": 0.5
+     },
+     {
+      "k": "d",
+      "t": "Verhandlungen über die Genehmigungsfähigkeit",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Kostenberechnung nach DIN 276 und Vergleich mit der Kostenschätzung",
+      "p": 1.25
+     },
+     {
+      "k": "f",
+      "t": "Fortschreiben des Terminplans",
+      "p": 0.2
+     },
+     {
+      "k": "g",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.3
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Vorlagen und Nachweise für öffentlich-rechtliche Genehmigungen oder Zustimmungen einschließlich der Anträge auf Ausnahmen und Befreiungen, sowie notwendiger Verhandlungen mit Behörden unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 1.8
+     },
+     {
+      "k": "b",
+      "t": "Einreichen der Vorlagen",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Ergänzen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung mit allen für die Ausführung notwendigen Einzelangaben (zeichnerisch und textlich) auf Grundlage der Entwurfs- und Genehmigungsplanung bis zur ausführungsreifen Lösung, als Grundlage für die weiteren Leistungsphasen",
+      "p": 13.75
+     },
+     {
+      "k": "b",
+      "t": "Ausführungs-, Detail- und Konstruktionszeichnungen nach Art und Größe des Objekts im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen, z.B. bei Gebäuden im Maßstab 1:50 bis 1:1, z.B. bei Innenräumen im Maßstab 1:20 bis 1:1",
+      "p": 13.0
+     },
+     {
+      "k": "c",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten, sowie Koordination und Integration von deren Leistungen",
+      "p": 1.25
+     },
+     {
+      "k": "d",
+      "t": "Fortschreiben des Terminplans",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Fortschreiben der Ausführungsplanung aufgrund der gewerkeorientierten Bearbeitung während der Objektausführung",
+      "p": 1.0
+     },
+     {
+      "k": "f",
+      "t": "Überprüfen erforderlicher Montagepläne der vom Objektplaner geplanten Baukonstruktionen und baukonstruktiven Einbauten auf Übereinstimmung mit der Ausführungsplanung",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 30.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufstellen eines Vergabeterminplans",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen von Leistungsbeschreibungen mit Leistungsverzeichnissen nach Leistungsbereichen, Ermitteln und Zusammenstellen von Mengen auf Grundlage der Ausführungsplanung unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 5.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Koordinieren der Schnittstellen zu den Leistungsbeschreibungen der an der Planung fachlich Beteiligten",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Ermitteln der Kosten auf Grundlage vom Planer bepreister Leistungsverzeichnisse",
+      "p": 0.8
+     },
+     {
+      "k": "e",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.2
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vergabeunterlagen für alle Leistungsbereiche",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 7.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Koordinieren der Vergaben der Fachplaner",
+      "p": 0.2
+     },
+     {
+      "k": "b",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Prüfen und Werten der Angebote einschließlich Aufstellen eines Preisspiegels nach Einzelpositionen oder Teilleistungen, Prüfen und Werten der Angebote zusätzlicher und geänderter Leistungen der ausführenden Unternehmen und der Angemessenheit der Preise",
+      "p": 2.0
+     },
+     {
+      "k": "d",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.1
+     },
+     {
+      "k": "e",
+      "t": "Erstellen der Vergabevorschläge, Dokumentation des Vergabeverfahrens",
+      "p": 0.25
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vertragsunterlagen für alle Leistungsbereiche",
+      "p": 0.1
+     },
+     {
+      "k": "g",
+      "t": "Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen oder der Kostenberechnung",
+      "p": 0.1
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken bei der Auftragserteilung",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 3.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Überwachen der Ausführung des Objektes auf Übereinstimmung mit der öffentlich-rechtlichen Genehmigung oder Zustimmung, den Verträgen mit ausführenden Unternehmen, den Ausführungsunterlagen, den einschlägigen Vorschriften sowie mit den allgemein anerkannten Regeln der Technik",
+      "p": 18.0
+     },
+     {
+      "k": "b",
+      "t": "Überwachen der Ausführung von Tragwerken mit sehr geringen und geringen Planungsanforderungen auf Übereinstimmung mit dem Standsicherheitsnachweis",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Koordinieren der an der Objektüberwachung fachlich Beteiligten",
+      "p": 1.25
+     },
+     {
+      "k": "d",
+      "t": "Aufstellen, Fortschreiben und Überwachen eines Terminplans (Balkendiagramm)",
+      "p": 1.25
+     },
+     {
+      "k": "e",
+      "t": "Dokumentation des Bauablaufs (z.B. Bautagebuch)",
+      "p": 0.75
+     },
+     {
+      "k": "f",
+      "t": "Gemeinsames Aufmaß mit den ausführenden Unternehmen",
+      "p": 1.0
+     },
+     {
+      "k": "g",
+      "t": "Rechnungsprüfung einschließlich Prüfen der Aufmaße der bauausführenden Unternehmen",
+      "p": 3.75
+     },
+     {
+      "k": "h",
+      "t": "Vergleich der Ergebnisse der Rechnungsprüfungen mit den Auftragssummen einschließlich Nachträgen",
+      "p": 1.0
+     },
+     {
+      "k": "i",
+      "t": "Kostenkontrolle durch Überprüfen der Leistungsabrechnung der bauausführenden Unternehmen im Vergleich zu den Vertragspreisen",
+      "p": 0.7
+     },
+     {
+      "k": "j",
+      "t": "Kostenfeststellung, z.B. nach DIN 276",
+      "p": 1.0
+     },
+     {
+      "k": "k",
+      "t": "Organisation der Abnahme der Bauleistungen unter Mitwirkung anderer an der Planung und Objektüberwachung fachlich Beteiligter, Feststellung von Mängeln, Abnahmeempfehlung für den Auftraggeber",
+      "p": 1.5
+     },
+     {
+      "k": "l",
+      "t": "Antrag auf öffentlich-rechtliche Abnahmen und Teilnahme daran",
+      "p": 0.1
+     },
+     {
+      "k": "m",
+      "t": "Systematische Zusammenstellung der Dokumentation, zeichnerischen Darstellungen und rechnerischen Ergebnisse des Objekts",
+      "p": 0.25
+     },
+     {
+      "k": "n",
+      "t": "Übergabe des Objekts",
+      "p": 0.25
+     },
+     {
+      "k": "o",
+      "t": "Auflisten der Verjährungsfristen für Mängelansprüche",
+      "p": 0.1
+     },
+     {
+      "k": "p",
+      "t": "Überwachen der Beseitigung der bei der Abnahme festgestellten Mängel",
+      "p": 1.0
+     }
+    ],
+    "gesamt": 32.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.8
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.3",
+  "lb": "Freianlagen",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung auf Grund der Vorgaben oder der Bedarfsplanung des Auftraggebers oder vorliegender Planungs- und Genehmigungsunterlagen",
+      "p": 1.5
+     },
+     {
+      "k": "b",
+      "t": "Ortsbesichtigung",
+      "p": 0.2
+     },
+     {
+      "k": "c",
+      "t": "Beraten zum gesamten Leistungs- und Untersuchungsbedarf",
+      "p": 0.5
+     },
+     {
+      "k": "d",
+      "t": "Formulieren von Entscheidungshilfen für die Auswahl anderer an der Planung fachlich Beteiligter",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.3
+     }
+    ],
+    "gesamt": 3.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen, Abstimmen der Leistungen mit den fachlich an der Planung Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "b",
+      "t": "Abstimmen der Zielvorstellungen",
+      "p": 0.25
+     },
+     {
+      "k": "c",
+      "t": "Erfassen, Bewerten und Erläutern der Wechselwirkungen im Ökosystem",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Erarbeiten eines Planungskonzeptes einschließlich Untersuchen und Bewerten von Varianten nach gleichen Anforderungen unter Berücksichtigung zum Beispiel: - der Topographie und weiteren standörtlichen und ökologischen Rahmenbedingungen - der Umweltbelange einschließlich der natur-und artenschutzrechtlichen Anforderungen und der vegetationstechnischen Bedingungen - der gestalterischen und funktionalen Anforderungen - Klären der wesentlichen Zusammenhänge, Vorgänge, Bedingungen; Abstimmen oder Koordinieren unter Integration der Beiträge anderer an der Planung Beteiligter",
+      "p": 4.25
+     },
+     {
+      "k": "e",
+      "t": "Darstellen des Vorentwurfs mit Erläuterungen und Angaben zum terminlichen Ablauf",
+      "p": 2.75
+     },
+     {
+      "k": "f",
+      "t": "Kostenschätzung nach DIN 276, Vergleich mit den finanziellen Rahmenbedingungen",
+      "p": 1.0
+     },
+     {
+      "k": "g",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Vorplanungsergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 10.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Entwurfsplanung auf Grundlage der Vorplanung unter Vertiefung zum Beispiel der gestalterischen, funktionalen, wirtschaftlichen, standörtlichen, ökologischen, natur- und artenschutzrechtlichen Anforderungen Abstimmen oder Koordinieren unter Integration der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 6.75
+     },
+     {
+      "k": "b",
+      "t": "Abstimmen der Planung mit zu beteiligenden Stellen und Behörden",
+      "p": 0.5
+     },
+     {
+      "k": "c",
+      "t": "Darstellen des Entwurfs zum Beispiel im Maßstab 1:500 bis 1:100, mit erforderlichen Angaben insbesondere - zur Bepflanzung, - zu Materialien und Ausstattungen, - zu Maßnahmen auf Grund rechtlicher Vorgaben, - zum terminlichen Ablauf",
+      "p": 5.5
+     },
+     {
+      "k": "d",
+      "t": "Objektbeschreibung mit Erläuterung von Ausgleichs und Ersatzmaßnahmen nach Maßgabe der naturschutzrechtlichen Eingriffsregelung",
+      "p": 1.0
+     },
+     {
+      "k": "e",
+      "t": "Kostenberechnung, zum Beispiel nach DIN 276 einschließlich zugehöriger Mengenermittlung",
+      "p": 1.5
+     },
+     {
+      "k": "f",
+      "t": "Vergleich der Kostenberechnung mit der Kostenschätzung",
+      "p": 0.25
+     },
+     {
+      "k": "g",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Entwurfsplanungsergebnisse",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 16.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Vorlagen und Nachweise für öffentlich-rechtliche Genehmigungen oder Zustimmungen einschließlich der Anträge auf Ausnahmen und Befreiungen, sowie notwendiger Verhandlungen mit Behörden unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 3.65
+     },
+     {
+      "k": "b",
+      "t": "Einreichen der Vorlagen",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Ergänzen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 4.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung auf Grundlage der Entwurfs- und Genehmigungsplanung bis zur ausführungsreifen Lösung als Grundlage für die weiteren Leistungsphasen",
+      "p": 7.5
+     },
+     {
+      "k": "b",
+      "t": "Erstellen von Plänen oder Beschreibungen, je nach Art des Bauvorhabens zum Beispiel im Maßstab 1:200 bis 1:50",
+      "p": 7.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen oder Koordinieren unter Integration der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Darstellen der Freianlagen mit den für die Ausführung notwendigen Angaben, Detail- oder Konstruktionszeichnungen, insbesondere - zu Oberflächenmaterial, -befestigungen und -relief, - zu ober- und unterirdischen Einbauten und Ausstattungen, - zur Vegetation mit Angaben zu Arten, Sorten und Qualitäten, - zu landschaftspflegerischen, naturschutzfachlichen oder artenschutzrechtlichen Maßnahmen",
+      "p": 8.5
+     },
+     {
+      "k": "e",
+      "t": "Fortschreiben der Angaben zum terminlichen Ablauf",
+      "p": 0.25
+     },
+     {
+      "k": "f",
+      "t": "Fortschreiben der Ausführungsplanung während der Objektausführung",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 25.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufstellen von Leistungsbeschreibungen mit Leistungsverzeichnissen",
+      "p": 3.0
+     },
+     {
+      "k": "b",
+      "t": "Ermitteln und Zusammenstellen von Mengen auf Grundlage der Ausführungsplanung",
+      "p": 1.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen oder Koordinieren der Leistungsbeschreibungen mit den an der Planung fachlich Beteiligten",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Aufstellen eines Terminplans unter Berücksichtigung jahreszeitlicher, bauablaufbedingter und witterungsbedingter Erfordernisse",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Ermitteln der Kosten auf Grundlage der vom Planer bepreisten Leistungsverzeichnisse",
+      "p": 1.4
+     },
+     {
+      "k": "f",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "g",
+      "t": "Zusammenstellen der Vergabeunterlagen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 7.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Prüfen und Werten der Angebote einschließlich Aufstellen eines Preisspiegels nach Einzelpositionen oder Teilleistungen, Prüfen und Werten der Angebote zusätzlicher und geänderter Leistungen der ausführenden Unternehmen und der Angemessenheit der Preise",
+      "p": 1.75
+     },
+     {
+      "k": "c",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.2
+     },
+     {
+      "k": "d",
+      "t": "Erstellen der Vergabevorschläge, Dokumentation des Vergabeverfahrens",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Zusammenstellen der Vertragsunterlagen",
+      "p": 0.1
+     },
+     {
+      "k": "f",
+      "t": "Kostenkontrolle durch Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen und der Kostenberechnung",
+      "p": 0.5
+     },
+     {
+      "k": "g",
+      "t": "Mitwirken bei der Auftragserteilung",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 3.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Überwachen der Ausführung des Objekts auf Übereinstimmung mit der Genehmigung oder Zustimmung, den Verträgen mit ausführenden Unternehmen, den Ausführungsunterlagen, den einschlägigen Vorschriften sowie mit den allgemein anerkannten Regeln der Technik",
+      "p": 18.0
+     },
+     {
+      "k": "b",
+      "t": "Überprüfen von Pflanzen- und Materiallieferungen",
+      "p": 1.4
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen mit den oder Koordinieren der an der Objektüberwachung fachlich Beteiligten",
+      "p": 0.75
+     },
+     {
+      "k": "d",
+      "t": "Fortschreiben und Überwachen des Terminplans unter Berücksichtigung jahreszeitlicher, bauablaufbedingter und witterungsbedingter Erfordernisse",
+      "p": 0.6
+     },
+     {
+      "k": "e",
+      "t": "Dokumentation des Bauablaufes (zum Beispiel Bautagebuch), Feststellen des Anwuchsergebnisses",
+      "p": 0.75
+     },
+     {
+      "k": "f",
+      "t": "Mitwirken beim Aufmaß mit den bauausführenden Unternehmen",
+      "p": 1.0
+     },
+     {
+      "k": "g",
+      "t": "Rechnungsprüfung einschließlich Prüfen der Aufmaße der ausführenden Unternehmen",
+      "p": 2.75
+     },
+     {
+      "k": "h",
+      "t": "Vergleich der Ergebnisse der Rechnungsprüfungen mit den Auftragssummen einschließlich Nachträgen",
+      "p": 0.75
+     },
+     {
+      "k": "i",
+      "t": "Organisation der Abnahme der Bauleistungen unter Mitwirkung anderer an der Planung und Objektüberwachung fachlich Beteiligter, Feststellung von Mängeln, Abnahmeempfehlung für den Auftraggeber",
+      "p": 0.5
+     },
+     {
+      "k": "j",
+      "t": "Antrag auf öffentlich-rechtliche Abnahmen und Teilnahme daran",
+      "p": 0.25
+     },
+     {
+      "k": "k",
+      "t": "Übergabe des Objekts",
+      "p": 0.25
+     },
+     {
+      "k": "l",
+      "t": "Überwachen der Beseitigung der bei der Abnahme festgestellten Mängel",
+      "p": 0.5
+     },
+     {
+      "k": "m",
+      "t": "Auflisten der Verjährungsfristen für Mängelansprüche",
+      "p": 0.25
+     },
+     {
+      "k": "n",
+      "t": "Überwachen der Fertigstellungspflege bei vegetationstechnischen Maßnahmen",
+      "p": 0.5
+     },
+     {
+      "k": "o",
+      "t": "Kostenkontrolle durch Überprüfen der Leistungsabrechnung der bauausführenden Unternehmen im Vergleich zu den Vertragspreisen",
+      "p": 0.5
+     },
+     {
+      "k": "p",
+      "t": "Kostenfeststellung, zum Beispiel nach DIN 276",
+      "p": 1.0
+     },
+     {
+      "k": "q",
+      "t": "Systematische Zusammenstellung der Dokumentation, zeichnerischen Darstellungen und rechnerischen Ergebnisse des Objekts",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 30.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.8
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.4",
+  "lb": "Ingenieurbauwerke",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung aufgrund der Vorgaben oder der Bedarfsplanung des Auftraggebers",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Ermitteln der Planungsrandbedingungen sowie Beraten zum gesamten Leistungsbedarf",
+      "p": 0.6
+     },
+     {
+      "k": "c",
+      "t": "Formulieren von Entscheidungshilfen für die Auswahl anderer an der Planung fachlich Beteiligter",
+      "p": 0.1
+     },
+     {
+      "k": "d",
+      "t": "bei Objekten nach § 41 Nummer 6 und 7, die eine Tragwerksplanung erfordern: Klären der Aufgabenstellung auch auf dem Gebiet der Tragwerksplanung",
+      "p": 0.05
+     },
+     {
+      "k": "e",
+      "t": "Ortsbesichtigung",
+      "p": 0.05
+     },
+     {
+      "k": "f",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Abstimmen der Zielvorstellungen auf die öffentlich-rechtlichen Randbedingungen sowie Planungen Dritter",
+      "p": 0.2
+     },
+     {
+      "k": "c",
+      "t": "Untersuchen von Lösungsmöglichkeiten mit ihren Einflüssen auf bauliche und konstruktive Gestaltung, Zweckmäßigkeit, Wirtschaftlichkeit unter Beachtung der Umweltverträglichkeit",
+      "p": 2.5
+     },
+     {
+      "k": "d",
+      "t": "Beschaffen und Auswerten amtlicher Karten",
+      "p": 0.1
+     },
+     {
+      "k": "e",
+      "t": "Erarbeiten eines Planungskonzepts einschließlich Untersuchung der alternativen Lösungsmöglichkeiten nach gleichen Anforderungen mit zeichnerischer Darstellung und Bewertung unter Einarbeitung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 10.0
+     },
+     {
+      "k": "f",
+      "t": "Klären und Erläutern der wesentlichen fachspezifischen Zusammenhänge, Vorgänge und Bedingungen",
+      "p": 2.5
+     },
+     {
+      "k": "g",
+      "t": "Vorabstimmen mit Behörden und anderen an der Planung fachlich Beteiligten über die Genehmigungsfähigkeit, gegebenenfalls Mitwirken bei Verhandlungen über die Bezuschussung und Kostenbeteiligung",
+      "p": 1.5
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken beim Erläutern des Planungskonzepts gegenüber Dritten an bis zu 2 Terminen,",
+      "p": 0.5
+     },
+     {
+      "k": "i",
+      "t": "Überarbeiten des Planungskonzepts nach Bedenken und Anregungen",
+      "p": 0.5
+     },
+     {
+      "k": "j",
+      "t": "Kostenschätzung, Vergleich mit den finanziellen Rahmenbedingungen",
+      "p": 1.0
+     },
+     {
+      "k": "k",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 20.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten des Entwurfs auf Grundlage der Vorplanung durch zeichnerische Darstellung im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten, sowie Integration und Koordination der Fachplanungen",
+      "p": 18.85
+     },
+     {
+      "k": "b",
+      "t": "Erläuterungsbericht unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 1.0
+     },
+     {
+      "k": "c",
+      "t": "fachspezifische Berechnungen, ausgenommen Berechnungen aus anderen Leistungsbildern",
+      "p": 1.25
+     },
+     {
+      "k": "d",
+      "t": "Ermitteln und Begründen der zuwendungsfähigen Kosten, Mitwirken beim Aufstellen des Finanzierungsplans sowie Vorbereiten der Anträge auf Finanzierung",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken beim Erläutern des vorläufigen Entwurfs gegenüber Dritten an bis zu 3 Terminen, Überarbeiten des vorläufigen Entwurfs auf Grund von Bedenken und Anregungen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Vorabstimmen der Genehmigungsfähigkeit mit Behörden und anderen an der Planung fachlich Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "g",
+      "t": "Kostenberechnung einschließlich zugehöriger Mengenermittlung, Vergleich der Kostenberechnung mit der Kostenschätzung",
+      "p": 1.5
+     },
+     {
+      "k": "h",
+      "t": "Ermitteln der wesentlichen Bauphasen unter Berücksichtigung der Verkehrslenkung und der Aufrechterhaltung des Betriebes während der Bauzeit",
+      "p": 0.25
+     },
+     {
+      "k": "i",
+      "t": "Bauzeiten- und Kostenplan",
+      "p": 0.25
+     },
+     {
+      "k": "j",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.4
+     }
+    ],
+    "gesamt": 25.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Unterlagen für die erforderlichen öffentlich-rechtlichen Verfahren oder Genehmigungsverfahren einschließlich der Anträge auf Ausnahmen und Befreiungen, Aufstellen des Bauwerksverzeichnisses unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 3.5
+     },
+     {
+      "k": "b",
+      "t": "Erstellen des Grunderwerbsplanes und des Grunderwerbsverzeichnisses unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 0.25
+     },
+     {
+      "k": "c",
+      "t": "Vervollständigen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Abstimmen mit Behörden",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken in Genehmigungsverfahren einschließlich der Teilnahme an bis zu 4 Erläuterungs-, Erörterungsterminen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Mitwirken beim Abfassen von Stellungnahmen zu Bedenken und Anregungen in bis zu 10 Kategorien",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 5.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung auf Grundlage der Ergebnisse der Leistungsphasen 3 und 4 unter Berücksichtigung aller fachspezifischen Anforderungen und Verwendung der Beiträge anderer an der Planung fachlich Beteiligter bis zur ausführungsreifen Lösung",
+      "p": 6.5
+     },
+     {
+      "k": "b",
+      "t": "Zeichnerische Darstellung, Erläuterungen und zur Objektplanung gehörige Berechnungen mit allen für die Ausführung notwendigen Einzelangaben einschließlich Detailzeichnungen in den erforderlichen Maßstäben",
+      "p": 7.0
+     },
+     {
+      "k": "c",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten und Integrieren ihrer Beiträge bis zur ausführungsreifen Lösung",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Vervollständigen der Ausführungsplanung während der Objektausführung",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Ermitteln von Mengen nach Einzelpositionen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 4.75
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen der Vergabeunterlagen, insbesondere Anfertigen der Leistungsbeschreibungen mit Leistungsverzeichnissen sowie der Besonderen Vertragsbedingungen",
+      "p": 5.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Koordinieren der Schnittstellen zu den Leistungsbeschreibungen der anderen an der Planung fachlich Beteiligten",
+      "p": 0.75
+     },
+     {
+      "k": "d",
+      "t": "Festlegen der wesentlichen Ausführungsphasen",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Ermitteln der Kosten auf Grundlage der vom Planer (Entwurfsverfasser) bepreisten Leistungsverzeichnisse",
+      "p": 1.25
+     },
+     {
+      "k": "f",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer (Entwurfsverfasser) bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "g",
+      "t": "Zusammenstellen der Vergabeunterlagen",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 13.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Prüfen und Werten der Angebote, Aufstellen des Preisspiegels",
+      "p": 2.25
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Zusammenstellen der Leistungen der fachlich Beteiligten, die an der Vergabe mitwirken",
+      "p": 0.4
+     },
+     {
+      "k": "d",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Erstellen der Vergabevorschläge, Dokumentation des Vergabeverfahrens",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vertragsunterlagen",
+      "p": 0.1
+     },
+     {
+      "k": "g",
+      "t": "Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen und der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken bei der Auftragserteilung",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 4.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufsicht über die örtliche Bauüberwachung, Koordinierung der an der Objektüberwachung fachlich Beteiligten, einmaliges Prüfen von Plänen auf Übereinstimmung mit dem auszuführenden Objekt und Mitwirken bei deren Freigabe",
+      "p": 8.25
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen, Fortschreiben und Überwachen eines Terminplans (Balkendiagramm)",
+      "p": 0.75
+     },
+     {
+      "k": "c",
+      "t": "Veranlassen und Mitwirken beim Inverzugsetzen der ausführenden Unternehmen",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Kostenfeststellung, Vergleich der Kostenfeststellung mit der Auftragssumme",
+      "p": 1.25
+     },
+     {
+      "k": "e",
+      "t": "Abnahme von Bauleistungen, Leistungen und Lieferungen unter Mitwirkung der örtlichen Bauüberwachung und anderer an der Planung und Objektüberwachung fachlich Beteiligter, Feststellen von Mängeln, Fertigung einer Niederschrift über das Ergebnis der Abnahme",
+      "p": 2.5
+     },
+     {
+      "k": "f",
+      "t": "Überwachen der Prüfungen der Funktionsfähigkeit der Anlagenteile und der Gesamtanlage",
+      "p": 0.5
+     },
+     {
+      "k": "g",
+      "t": "Antrag auf behördliche Abnahmen und Teilnahme daran",
+      "p": 0.5
+     },
+     {
+      "k": "h",
+      "t": "Übergabe des Objekts",
+      "p": 0.5
+     },
+     {
+      "k": "i",
+      "t": "Auflisten der Verjährungsfristen der Mängelansprüche",
+      "p": 0.25
+     },
+     {
+      "k": "j",
+      "t": "Zusammenstellen und Übergeben der Dokumentation des Bauablaufs, der Bestandsunterlagen und der Wartungsvorschriften",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 0.8
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 1.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.5",
+  "lb": "Verkehrsanlagen",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung aufgrund der Vorgaben oder der Bedarfsplanung des Auftraggebers",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Ermitteln der Planungsrandbedingungen sowie Beraten zum gesamten Leistungsbedarf",
+      "p": 0.65
+     },
+     {
+      "k": "c",
+      "t": "Formulieren von Entscheidungshilfen für die Auswahl anderer an der Planung fachlich Beteiligter",
+      "p": 0.1
+     },
+     {
+      "k": "d",
+      "t": "Ortsbesichtigung",
+      "p": 0.05
+     },
+     {
+      "k": "e",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Beschaffen und Auswerten amtlicher Karten",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Analysieren der Grundlagen",
+      "p": 0.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen der Zielvorstellungen auf die öffentlich-rechtlichen Randbedingungen sowie Planungen Dritter",
+      "p": 0.3
+     },
+     {
+      "k": "d",
+      "t": "Untersuchen von Lösungsmöglichkeiten mit ihren Einflüssen auf bauliche und konstruktive Gestaltung, Zweckmäßigkeit, Wirtschaftlichkeit unter Beachtung der Umweltverträglichkeit",
+      "p": 2.0
+     },
+     {
+      "k": "e",
+      "t": "Erarbeiten eines Planungskonzepts einschließlich Untersuchung von bis zu 3 Varianten nach gleichen Anforderungen mit zeichnerischer Darstellung und Bewertung unter Einarbeitung der Beiträge anderer an der Planung fachlich Beteiligter. Überschlägige verkehrstechnische Bemessung der Verkehrsanlage, Ermitteln der Schallimmisionen von der Verkehrsanlage an kritischen Stellen nach Tabellenwerten Untersuchen der möglichen Schallschutzmaßnahmen ausgenommen detaillierte schalltechnische Untersuchungen",
+      "p": 11.0
+     },
+     {
+      "k": "f",
+      "t": "Klären und Erläutern der wesentlichen fachspezifischen Zusammenhänge, Vorgänge und Bedingungen",
+      "p": 2.5
+     },
+     {
+      "k": "g",
+      "t": "Vorabstimmen mit Behörden und anderen an der Planung fachlich Beteiligten über die Genehmigungsfähigkeit, gegebenenfalls Mitwirken bei Verhandlungen über die Bezuschussung und Kostenbeteiligung",
+      "p": 1.0
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken bei Erläutern des Planungskonzepts gegenüber Dritten an bis zu 2 Terminen,",
+      "p": 0.5
+     },
+     {
+      "k": "i",
+      "t": "Überarbeiten des Planungskonzepts nach Bedenken und Anregungen",
+      "p": 0.5
+     },
+     {
+      "k": "j",
+      "t": "Bereitstellen von Unterlagen als Auszüge aus der Voruntersuchung zur Verwendung für ein Raumordnungsverfahren",
+      "p": 0.25
+     },
+     {
+      "k": "k",
+      "t": "Kostenschätzung, Vergleich mit den finanziellen Rahmenbedingungen",
+      "p": 1.0
+     },
+     {
+      "k": "l",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren",
+      "p": 0.35
+     }
+    ],
+    "gesamt": 20.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten des Entwurfs auf Grundlage der Vorplanung durch zeichnerische Darstellung im erforderlichen Umfang und Detaillierungsgrad unter Berücksichtigung aller fachspezifischen Anforderungen Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten, sowie Integration und Koordination der Fachplanungen",
+      "p": 18.35
+     },
+     {
+      "k": "b",
+      "t": "Erläuterungsbericht unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 0.65
+     },
+     {
+      "k": "c",
+      "t": "Fachspezifische Berechnungen, ausgenommen Berechnungen aus anderen Leistungsbildern",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Ermitteln der zuwendungsfähigen Kosten, Mitwirken beim Aufstellen des Finanzierungsplans sowie Vorbereiten der Anträge auf Finanzierung",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken beim Erläutern des vorläufigen Entwurfs gegenüber Dritten an bis zu 3 Terminen, Überarbeiten des vorläufigen Entwurfs auf Grund von Bedenken und Anregungen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Vorabstimmen der Genehmigungsfähigkeit mit Behörden und anderen an der Planung fachlich Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "g",
+      "t": "Kostenberechnung einschließlich zugehöriger Mengenermittlung, Vergleich der Kostenberechnung mit der Kostenschätzung",
+      "p": 0.75
+     },
+     {
+      "k": "h",
+      "t": "Überschlägige Festlegung der Abmessungen von Ingenieurbauwerken",
+      "p": 0.55
+     },
+     {
+      "k": "i",
+      "t": "Ermitteln der Schallimmisionen von der Verkehrsanlage nach Tabellenwerten; Festlegen der erforderlichen Schallschutzmaßnahmen an der Verkehrsanlage, gegebenenfalls unter Einarbeitung der Ergebnisse detaillierter schalltechnischer Untersuchungen und Feststellen der Notwendigkeit von Schallschutzmaßnahmen an betroffenen Gebäuden",
+      "p": 0.5
+     },
+     {
+      "k": "j",
+      "t": "Rechnerische Festlegung des Objekts",
+      "p": 0.5
+     },
+     {
+      "k": "k",
+      "t": "Darlegen der Auswirkungen auf Zwangspunkte",
+      "p": 0.1
+     },
+     {
+      "k": "l",
+      "t": "Nachweis der Lichtraumprofile",
+      "p": 0.1
+     },
+     {
+      "k": "m",
+      "t": "Ermitteln der wesentlichen Bauphasen unter Berücksichtigung der Verkehrslenkung und der Aufrechterhaltung des Betriebes während der Bauzeit",
+      "p": 0.5
+     },
+     {
+      "k": "n",
+      "t": "Bauzeiten- und Kostenplan",
+      "p": 0.25
+     },
+     {
+      "k": "o",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 25.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Unterlagen für die erforderlichen öffentlich-rechtlichen Verfahren oder Genehmigungsverfahren einschließlich der Anträge auf Ausnahmen und Befreiungen, Aufstellen des Bauwerksverzeichnisses unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 5.75
+     },
+     {
+      "k": "b",
+      "t": "Erstellen des Grunderwerbsplanes und des Grunderwerbsverzeichnisses unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 0.5
+     },
+     {
+      "k": "c",
+      "t": "Vervollständigen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Abstimmen mit Behörden",
+      "p": 0.75
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken in Genehmigungsverfahren einschließlich der Teilnahme an bis zu 4 Erläuterungs-, Erörterungsterminen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Mitwirken beim Abfassen von Stellungnahmen zu Bedenken und Anregungen in bis zu 10 Kategorien",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 8.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung auf Grundlage der Ergebnisse der Leistungsphasen 3 und 4 unter Berücksichtigung aller fachspezifischen Anforderungen und Verwendung der Beiträge anderer an der Planung fachlich Beteiligter bis zur ausführungsreifen Lösung",
+      "p": 6.5
+     },
+     {
+      "k": "b",
+      "t": "Zeichnerische Darstellung, Erläuterungen und zur Objektplanung gehörige Berechnungen mit allen für die Ausführung notwendigen Einzelangaben einschließlich Detailzeichnungen in den erforderlichen Maßstäben",
+      "p": 7.0
+     },
+     {
+      "k": "c",
+      "t": "Bereitstellen der Arbeitsergebnisse als Grundlage für die anderen an der Planung fachlich Beteiligten und Integrieren ihrer Beiträge bis zur ausführungsreifen Lösung",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Vervollständigen der Ausführungsplanung während der Objektausführung",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Ermitteln von Mengen nach Einzelpositionen unter Verwendung der Beiträge anderer an der Planung fachlich Beteiligter",
+      "p": 4.0
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen der Vergabeunterlagen, insbesondere Anfertigen der Leistungsbeschreibungen mit Leistungsverzeichnissen sowie der Besonderen Vertragsbedingungen",
+      "p": 4.5
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Koordinieren der Schnittstellen zu den Leistungsbeschreibungen der anderen an der Planung fachlich Beteiligten",
+      "p": 0.5
+     },
+     {
+      "k": "d",
+      "t": "Festlegen der wesentlichen Ausführungsphasen",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Ermitteln der Kosten auf Grundlage der vom Planer (Entwurfsverfasser) bepreisten Leistungsverzeichnisse",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer (Entwurfsverfasser) bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.15
+     },
+     {
+      "k": "g",
+      "t": "Zusammenstellen der Vergabeunterlagen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 10.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Prüfen und Werten der Angebote, Aufstellen des Preisspiegels",
+      "p": 2.25
+     },
+     {
+      "k": "c",
+      "t": "Abstimmen und Zusammenstellen der Leistungen der fachlich Beteiligten, die an der Vergabe mitwirken",
+      "p": 0.4
+     },
+     {
+      "k": "d",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Erstellen der Vergabevorschläge, Dokumentation des Vergabeverfahrens",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vertragsunterlagen",
+      "p": 0.1
+     },
+     {
+      "k": "g",
+      "t": "Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen und der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken bei der Auftragserteilung",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 4.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufsicht über die örtliche Bauüberwachung, Koordinierung der an der Objektüberwachung fachlich Beteiligten, einmaliges Prüfen von Plänen auf Übereinstimmung mit dem auszuführenden Objekt und Mitwirken bei deren Freigabe",
+      "p": 8.25
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen, Fortschreiben und Überwachen eines Terminplans (Balkendiagramm)",
+      "p": 0.7
+     },
+     {
+      "k": "c",
+      "t": "Veranlassen und Mitwirken daran, die ausführenden Unternehmen in Verzug zu setzen",
+      "p": 0.25
+     },
+     {
+      "k": "d",
+      "t": "Kostenfeststellung, Vergleich der Kostenfeststellung mit der Auftragssumme",
+      "p": 1.25
+     },
+     {
+      "k": "e",
+      "t": "Abnahme von Bauleistungen, Leistungen und Lieferungen unter Mitwirkung der örtlichen Bauüberwachung und anderer an der Planung und Objektüberwachung fachlich Beteiligter, Feststellen von Mängeln, Fertigung einer Niederschrift über das Ergebnis der Abnahme",
+      "p": 2.5
+     },
+     {
+      "k": "f",
+      "t": "Antrag auf behördliche Abnahmen und Teilnahme daran",
+      "p": 0.4
+     },
+     {
+      "k": "g",
+      "t": "Überwachen der Prüfungen der Funktionsfähigkeit der Anlagenteile und der Gesamtanlage",
+      "p": 0.4
+     },
+     {
+      "k": "h",
+      "t": "Übergabe des Objekts",
+      "p": 0.35
+     },
+     {
+      "k": "i",
+      "t": "Auflisten der Verjährungsfristen der Mängelansprüche",
+      "p": 0.15
+     },
+     {
+      "k": "j",
+      "t": "Zusammenstellen und Übergeben der Dokumentation des Bauablaufs, der Bestandsunterlagen und der Wartungsvorschriften",
+      "p": 0.75
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 0.8
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.1
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 1.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.6",
+  "lb": "Tragwerksplanung",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung aufgrund der Vorgaben oder der Bedarfsplanung des Auftraggebers im Benehmen mit dem Objektplaner",
+      "p": 2.6
+     },
+     {
+      "k": "b",
+      "t": "Zusammenstellen der die Aufgabe beeinflussenden Planungsabsichten",
+      "p": 0.25
+     },
+     {
+      "k": "c",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 3.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Beraten in statisch-konstruktiver Hinsicht unter Berücksichtigung der Belange der Standsicherheit, der Gebrauchsfähigkeit und der Wirtschaftlichkeit",
+      "p": 0.5
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei dem Erarbeiten eines Planungskonzepts einschließlich Untersuchung der Lösungsmöglichkeiten des Tragwerks unter gleichen Objektbedingungen mit skizzenhafter Darstellung, Klärung und Angabe der für das Tragwerk wesentlichen konstruktiven Festlegungen für zum Beispiel Baustoffe, Bauarten und Herstellungsverfahren, Konstruktionsraster und Gründungsart",
+      "p": 8.0
+     },
+     {
+      "k": "d",
+      "t": "Mitwirken bei Vorverhandlungen mit Behörden und anderen an der Planung fachlich Beteiligten über die Genehmigungsfähigkeit",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken bei der Kostenschätzung und bei der Terminplanung",
+      "p": 0.65
+     },
+     {
+      "k": "f",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 10.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Tragwerkslösung, unter Beachtung der durch die Objektplanung integrierten Fachplanungen, bis zum konstruktiven Entwurf mit zeichnerischer Darstellung",
+      "p": 8.5
+     },
+     {
+      "k": "b",
+      "t": "Überschlägige statische Berechnung und Bemessung",
+      "p": 1.5
+     },
+     {
+      "k": "c",
+      "t": "Grundlegende Festlegungen der konstruktiven Details und Hauptabmessungen des Tragwerks für zum Beispiel Gestaltung der tragenden Querschnitte, Aussparungen und Fugen; Ausbildung der Auflager- und Knotenpunkte sowie der Verbindungsmittel",
+      "p": 2.25
+     },
+     {
+      "k": "d",
+      "t": "Überschlägiges Ermitteln der Betonstahlmengen im Stahlbetonbau, der Stahlmengen im Stahlbau und der Holzmengen im Ingenieurholzbau",
+      "p": 1.0
+     },
+     {
+      "k": "e",
+      "t": "Mitwirken bei der Objektbeschreibung bzw. beim Erläuterungsbericht",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Mitwirken bei Verhandlungen mit Behörden und anderen an der Planung fachlich Beteiligten über die Genehmigungsfähigkeit",
+      "p": 0.25
+     },
+     {
+      "k": "g",
+      "t": "Mitwirken bei der Kostenberechnung und bei der Terminplanung",
+      "p": 0.5
+     },
+     {
+      "k": "h",
+      "t": "Mitwirken beim Vergleich der Kostenberechnung mit der Kostenschätzung",
+      "p": 0.25
+     },
+     {
+      "k": "i",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 15.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Aufstellen der prüffähigen statischen Berechnungen für das Tragwerk unter Berücksichtigung der vorgegebenen bauphysikalischen Anforderungen",
+      "p": 21.0
+     },
+     {
+      "k": "b",
+      "t": "Bei Ingenieurbauwerken: Erfassen von normalen Bauzuständen",
+      "p": 1.0
+     },
+     {
+      "k": "c",
+      "t": "Anfertigen der Positionspläne für das Tragwerk oder Eintragen der statischen Positionen, der Tragwerksabmessungen, der Verkehrslasten, der Art und Güte der Baustoffe und der Besonderheiten der Konstruktionen in die Entwurfszeichnungen des Objektsplaners",
+      "p": 7.0
+     },
+     {
+      "k": "d",
+      "t": "Zusammenstellen der Unterlagen der Tragwerksplanung zur Genehmigung",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Abstimmen mit Prüfämtern und Prüfingenieuren oder Eigenkontrolle",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Vervollständigen und Berichtigen der Berechnungen und Pläne",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 30.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Durcharbeiten der Ergebnisse der Leistungsphasen 3 und 4 unter Beachtung der durch die Objektplanung integrierten Fachplanungen",
+      "p": 7.0
+     },
+     {
+      "k": "b",
+      "t": "Anfertigen der Schalpläne in Ergänzung der fertig gestellten Ausführungspläne des Objektplaners",
+      "p": 12.0
+     },
+     {
+      "k": "c",
+      "t": "Zeichnerische Darstellung der Konstruktionen mit Einbau- und Verlegeanweisungen, zum Beispiel Bewehrungspläne, Stahlbau- oder Holzkonstruktionspläne mit Leitdetails (keine Werkstattzeichnungen)",
+      "p": 18.0
+     },
+     {
+      "k": "d",
+      "t": "Aufstellen von Stahl- oder Stücklisten als Ergänzung zur zeichnerischen Darstellung der Konstruktionen mit Stahlmengenermittlung",
+      "p": 2.5
+     },
+     {
+      "k": "e",
+      "t": "Fortführen der Abstimmung mit Prüfämtern und Prüfingenieuren oder Eigenkontrolle",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 40.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Ermitteln der Betonstahlmengen im Stahlbetonbau, der Stahlmengen in Stahlbau und der Holzmengen im Ingenieurholzbau als Ergebnis der Ausführungsplanung und als Beitrag zur Mengenermittlung des Objektplaners",
+      "p": 1.0
+     },
+     {
+      "k": "b",
+      "t": "Überschlägiges Ermitteln der Mengen der konstruktiven Stahlteile und statisch erforderlichen Verbindungs- und Befestigungsmittel im Ingenieurholzbau",
+      "p": 0.5
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken beim Erstellen der Leistungsbeschreibung als Ergänzung zu den Mengenermittlungen als Grundlage für das Leistungsverzeichnis des Tragwerks",
+      "p": 0.5
+     }
+    ],
+    "gesamt": 2.0
+   }
+  ]
+ },
+ {
+  "anlage": "1.7",
+  "lb": "Technische Ausrüstung",
+  "phasen": [
+   {
+    "lph": 1,
+    "items": [
+     {
+      "k": "a",
+      "t": "Klären der Aufgabenstellung aufgrund der Vorgaben oder der Bedarfsplanung des Auftraggebers im Benehmen mit dem Objektplaner",
+      "p": 1.5
+     },
+     {
+      "k": "b",
+      "t": "Ermitteln der Planungsrandbedingungen und Beraten zum Leistungsbedarf und ggf. zur technischen Erschließung",
+      "p": 0.3
+     },
+     {
+      "k": "c",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.2
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 2,
+    "items": [
+     {
+      "k": "a",
+      "t": "Analysieren der Grundlagen, Mitwirken beim Abstimmen der Leistungen mit den Planungsbeteiligten",
+      "p": 0.8
+     },
+     {
+      "k": "b",
+      "t": "Erarbeiten eines Planungskonzepts, dazu gehören z.B.: Vordimensionieren der Systeme und maßbestimmenden Anlagenteile, Untersuchen von alternativen Lösungsmöglichkeiten bei gleichen Nutzungsanforderungen einschließlich Wirtschaftlichkeitsvorbetrachtung, zeichnerische Darstellung zur Integration in die Objektplanung unter Berücksichtigung exemplarischer Details, Angaben zum Raumbedarf",
+      "p": 5.25
+     },
+     {
+      "k": "c",
+      "t": "Aufstellen eines Funktionsschemas bzw. Prinzipschaltbildes für jede Anlage",
+      "p": 1.0
+     },
+     {
+      "k": "d",
+      "t": "Klären und Erläutern der wesentlichen fachübergreifenden Prozesse, Randbedingungen und Schnittstellen, Mitwirken bei der Integration der technischen Anlagen",
+      "p": 0.8
+     },
+     {
+      "k": "e",
+      "t": "Vorverhandlungen mit Behörden über die Genehmigungsfähigkeit und mit den zu beteiligenden Stellen zur Infrastruktur",
+      "p": 0.2
+     },
+     {
+      "k": "f",
+      "t": "Kostenschätzung nach DIN 276 (2.Ebene) und bei der Terminplanung",
+      "p": 0.7
+     },
+     {
+      "k": "g",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 9.0
+   },
+   {
+    "lph": 3,
+    "items": [
+     {
+      "k": "a",
+      "t": "Durcharbeiten des Planungskonzepts (stufenweise Erarbeitung einer Lösung) unter Berücksichtigung aller fachspezifischen Anforderungen sowie unter Beachtung der durch die Objektplanung integrierten Fachplanungen, bis zum vollständigen Entwurf",
+      "p": 5.5
+     },
+     {
+      "k": "b",
+      "t": "Festlegen aller Systeme und Anlagenteile",
+      "p": 0.25
+     },
+     {
+      "k": "c",
+      "t": "Berechnen und Bemessen der technischen Anlagen und Anlagenteile, Abschätzen von jährlichen Bedarfswerten (z. B. Nutz-, End- und Primärenergiebedarf) und Betriebskosten; Abstimmen des Platzbedarfs für technische Anlagen und Anlagenteile; Zeichnerische Darstellung des Entwurfs in einem mit dem Objekt-planer abgestimmten Ausgabemaßstab mit Angabe maßbestimmender Dimensionen Fortschreiben und Detaillieren der Funktions- und Strangschemata der Anlagen Auflisten aller Anlagen mit technischen Daten und Angaben z.B. für Energiebilanzierungen Anlagenbeschreibungen mit Angabe der Nutzungsbedingungen",
+      "p": 9.95
+     },
+     {
+      "k": "d",
+      "t": "Übergeben der Berechnungsergebnisse an andere Planungsbeteiligte zum Aufstellen vorgeschriebener Nachweise; Angabe und Abstimmung der für die Tragwerksplanung notwendigen Angaben über Durchführungen und Lastangaben (ohne Anfertigen von Schlitz- und Durchführungsplänen)",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Verhandlungen mit Behörden und mit anderen zu beteiligenden Stellen über die Genehmigungsfähigkeit",
+      "p": 0.15
+     },
+     {
+      "k": "f",
+      "t": "Kostenberechnung nach DIN 276 (3.Ebene) und bei der Terminplanung",
+      "p": 0.65
+     },
+     {
+      "k": "g",
+      "t": "Kostenkontrolle durch Vergleich der Kostenberechnung mit der Kostenschätzung",
+      "p": 0.1
+     },
+     {
+      "k": "h",
+      "t": "Zusammenfassen, Erläutern und Dokumentieren der Ergebnisse",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 17.0
+   },
+   {
+    "lph": 4,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten und Zusammenstellen der Vorlagen und Nachweise für öffentlich-rechtliche Genehmigungen oder Zustimmungen, einschließlich der Anträge auf Ausnahmen oder Befreiungen sowie Mitwirken bei Verhandlungen mit Behörden",
+      "p": 1.75
+     },
+     {
+      "k": "b",
+      "t": "Vervollständigen und Anpassen der Planungsunterlagen, Beschreibungen und Berechnungen",
+      "p": 0.25
+     }
+    ],
+    "gesamt": 2.0
+   },
+   {
+    "lph": 5,
+    "items": [
+     {
+      "k": "a",
+      "t": "Erarbeiten der Ausführungsplanung auf Grundlage der Ergebnisse der Leistungsphasen 3 und 4 (stufenweise Erarbeitung und Darstellung der Lösung) unter Beachtung der durch die Objektplanung integrierten Fachplanungen bis zur ausführungsreifen Lösung",
+      "p": 4.5
+     },
+     {
+      "k": "b",
+      "t": "Fortschreiben der Berechnungen und Bemessungen zur Auslegung der technischen Anlagen und Anlagenteile Zeichnerische Darstellung der Anlagen in einem mit dem Objektplaner abgestimmten Ausgabemaßstab und Detaillierungsgrad einschließlich Dimensionen (keine Montage- oder Werkstattpläne) Anpassen und Detaillieren der Funktions- und Strangschemata der Anlagen bzw. der GA Funktionslisten, Abstimmen der Ausführungszeichnungen mit dem Objektplaner und den übrigen Fachplanern",
+      "p": 8.5
+     },
+     {
+      "k": "c",
+      "t": "Anfertigen von Schlitz- und Durchbruchsplänen",
+      "p": 4.0
+     },
+     {
+      "k": "d",
+      "t": "Fortschreibung des Terminplans",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Fortschreiben der Ausführungsplanung auf den Stand der Ausschreibungsergebnisse und der dann vorliegenden Ausführungsplanung des Objektplaners, Übergeben der fortgeschriebenen Ausführungsplanung an die ausführenden Unternehmen",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Prüfen und Anerkennen der Montage- und Werkstattpläne der ausführenden Unternehmen auf Übereinstimmung mit der Ausführungsplanung",
+      "p": 4.0
+     }
+    ],
+    "gesamt": 22.0
+   },
+   {
+    "lph": 6,
+    "items": [
+     {
+      "k": "a",
+      "t": "Ermitteln von Mengen als Grundlage für das Aufstellen von Leistungsverzeichnissen in Abstimmung mit Beiträgen anderer an der Planung fachlich Beteiligter",
+      "p": 2.9
+     },
+     {
+      "k": "b",
+      "t": "Aufstellen der Vergabeunterlagen, insbesondere mit Leistungsverzeichnissen nach Leistungsbereichen, einschließlich der Wartungsleistungen auf Grundlage bestehender Regelwerke",
+      "p": 3.05
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken beim Abstimmen der Schnittstellen zu den Leistungsbeschreibungen der anderen an der Planung fachlich Beteiligten",
+      "p": 0.1
+     },
+     {
+      "k": "d",
+      "t": "Ermitteln der Kosten auf Grundlage der vom Planer bepreisten Leistungsverzeichnisse",
+      "p": 0.75
+     },
+     {
+      "k": "e",
+      "t": "Kostenkontrolle durch Vergleich der vom Planer bepreisten Leistungsverzeichnisse mit der Kostenberechnung",
+      "p": 0.1
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vergabeunterlagen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 7.0
+   },
+   {
+    "lph": 7,
+    "items": [
+     {
+      "k": "a",
+      "t": "Einholen von Angeboten",
+      "p": 0.1
+     },
+     {
+      "k": "b",
+      "t": "Prüfen und Werten der Angebote, Aufstellen der Preisspiegel nach Einzelpositionen, Prüfen und Werten der Angebote für zusätzliche oder geänderte Leistungen der ausführenden Unternehmen und der Angemessenheit der Preise",
+      "p": 3.5
+     },
+     {
+      "k": "c",
+      "t": "Führen von Bietergesprächen",
+      "p": 0.5
+     },
+     {
+      "k": "d",
+      "t": "Vergleichen der Ausschreibungsergebnisse mit den vom Planer bepreisten Leistungsverzeichnissen und der Kostenberechnung",
+      "p": 0.25
+     },
+     {
+      "k": "e",
+      "t": "Erstellen der Vergabevorschläge, Mitwirken bei der Dokumentation der Vergabeverfahren",
+      "p": 0.5
+     },
+     {
+      "k": "f",
+      "t": "Zusammenstellen der Vertragsunterlagen und bei der Auftragserteilung",
+      "p": 0.15
+     }
+    ],
+    "gesamt": 5.0
+   },
+   {
+    "lph": 8,
+    "items": [
+     {
+      "k": "a",
+      "t": "Überwachen der Ausführung des Objekts auf Übereinstimmung mit der öffentlich-rechtlichen Genehmigung oder Zustimmung, den Verträgen mit den ausführenden Unternehmen, den Ausführungsunterlagen, den Montage- und Werkstattplänen, den einschlägigen Vorschriften und den allgemein anerkannten Regeln der Technik",
+      "p": 17.5
+     },
+     {
+      "k": "b",
+      "t": "Mitwirken bei der Koordination der am Projekt Beteiligten",
+      "p": 0.3
+     },
+     {
+      "k": "c",
+      "t": "Aufstellen, Fortschreiben und Überwachen des Terminplans (Balkendiagramm)",
+      "p": 0.65
+     },
+     {
+      "k": "d",
+      "t": "Dokumentation des Bauablaufs (Bautagebuch)",
+      "p": 0.5
+     },
+     {
+      "k": "e",
+      "t": "Prüfen und Bewerten der Notwendigkeit geänderter oder zusätzlicher Leistungen der Unternehmer und der Angemessenheit der Preise",
+      "p": 0.1
+     },
+     {
+      "k": "f",
+      "t": "Gemeinsames Aufmaß mit den ausführenden Unternehmen",
+      "p": 2.25
+     },
+     {
+      "k": "g",
+      "t": "Rechnungsprüfung in rechnerischer und fachlicher Hinsicht mit Prüfen und Bescheinigen des Leistungsstandes anhand nachvollziehbarer Leistungsnachweise",
+      "p": 6.5
+     },
+     {
+      "k": "h",
+      "t": "Kostenkontrolle durch Überprüfen der Leistungsabrechnungen der ausführenden Unternehmen im Vergleich zu den Vertragspreisen und dem Kostenanschlag.",
+      "p": 0.85
+     },
+     {
+      "k": "i",
+      "t": "Kostenfeststellung",
+      "p": 0.8
+     },
+     {
+      "k": "j",
+      "t": "Mitwirken bei Leistungs- u. Funktionsprüfungen",
+      "p": 0.5
+     },
+     {
+      "k": "k",
+      "t": "fachtechnische Abnahme der Leistungen auf Grundlage der vorgelegten Dokumentation, Erstellung eines Abnahmeprotokolls, Feststellen von Mängeln und Erteilen einer Abnahmeempfehlung",
+      "p": 2.5
+     },
+     {
+      "k": "l",
+      "t": "Antrag auf behördliche Abnahmen und Teilnahme daran",
+      "p": 0.1
+     },
+     {
+      "k": "m",
+      "t": "Prüfung der übergebenen Revisionsunterlagen auf Vollzähligkeit, Vollständigkeit und stichprobenartige Prüfung auf Übereinstimmung mit dem Stand der Ausführung",
+      "p": 0.75
+     },
+     {
+      "k": "n",
+      "t": "Auflisten der Verjährungsfristen der Ansprüche auf Mängelbeseitigung",
+      "p": 0.1
+     },
+     {
+      "k": "o",
+      "t": "Überwachen der Beseitigung der bei der Abnahme festgestellten Mängel",
+      "p": 1.5
+     },
+     {
+      "k": "p",
+      "t": "Systematische Zusammenstellung der Dokumentation, der zeichnerischen Darstellungen und rechnerischen Ergebnisse des Objekts",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 35.0
+   },
+   {
+    "lph": 9,
+    "items": [
+     {
+      "k": "a",
+      "t": "Fachliche Bewertung der innerhalb der Verjährungsfristen für Gewährleistungsansprüche festgestellten Mängel, längstens jedoch bis zum Ablauf von 5 Jahren seit Abnahme der Leistung, einschließlich notwendiger Begehungen",
+      "p": 0.5
+     },
+     {
+      "k": "b",
+      "t": "Objektbegehung zur Mängelfeststellung vor Ablauf der Verjährungsfristen für Mängelansprüche gegenüber den ausführenden Unternehmen",
+      "p": 0.4
+     },
+     {
+      "k": "c",
+      "t": "Mitwirken bei der Freigabe von Sicherheitsleistungen",
+      "p": 0.1
+     }
+    ],
+    "gesamt": 1.0
+   }
+  ]
+ }
+]

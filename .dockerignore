@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/dist-demo
+.git
+.env
+.env.*
+!.env.production.example
+demo
+apps/web/.demo
+*.log
+.DS_Store

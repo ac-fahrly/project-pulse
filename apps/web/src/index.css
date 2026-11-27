@@ -1,0 +1,121 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 11.1 Gestaltung: Inter für Text, JetBrains Mono für Zahlen; Hell- und Dunkelmodus.
+   Nordstern Linear.app (siehe docs/design.md): flach, Haarlinie, ein Akzent. */
+:root {
+  --background: oklch(1 0 0); /* #FFFFFF */
+  --foreground: oklch(0.2 0 0); /* #1A1A1A */
+  --card: oklch(0.985 0 0); /* #FAFAFA */
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+  /* Linear-Indigo #5E6AD2 */
+  --primary: oklch(0.55 0.17 273);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0 0);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.52 0 0); /* #6B6B6B */
+  /* Hover-/Selected-Fläche: neutral, nicht hue – wird für Sidebar-Aktiv und Dropdown-Highlights verwendet */
+  --accent: oklch(0.955 0 0);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.56 0.18 28); /* #A3341F-nah */
+  --success: oklch(0.52 0.12 155); /* #10794B-nah */
+  --warning: oklch(0.56 0.14 55); /* #915A00-nah */
+  --border: oklch(0.93 0 0); /* #EBEBEB */
+  --input: oklch(0.89 0 0);
+  --ring: oklch(0.55 0.17 273);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-border: oklch(0.93 0 0);
+  --radius: 0.375rem; /* 6 px – Komponentenstandard */
+  /* Motion, siehe design.md */
+  --motion-fast: 80ms;
+  --motion-base: 120ms;
+  --motion-slow: 180ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.dark {
+  --background: oklch(0.14 0 0); /* #0A0A0A */
+  --foreground: oklch(0.96 0 0); /* #F5F5F5 */
+  --card: oklch(0.17 0 0); /* #111111 */
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.18 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.68 0.14 273); /* #7B88E6-nah */
+  --primary-foreground: oklch(0.14 0 0);
+  --secondary: oklch(0.22 0 0);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.22 0 0);
+  --muted-foreground: oklch(0.65 0 0); /* #9A9A9A */
+  --accent: oklch(0.22 0 0);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.65 0.18 28); /* #E5564C-nah */
+  --success: oklch(0.7 0.16 155); /* #2FBE7C-nah */
+  --warning: oklch(0.74 0.16 70); /* #F0A82B-nah */
+  --border: oklch(0.22 0 0); /* #1F1F1F */
+  --input: oklch(0.26 0 0);
+  --ring: oklch(0.68 0.14 273);
+  --sidebar: oklch(0.14 0 0);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-border: oklch(0.22 0 0);
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  /* 8-px-Raster: nur 4/8/12/16/24/32/48 im Code verwenden (siehe design.md) */
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+}
+
+/* Zahlen, Beträge, Stunden, Projektnummern: bündig in Spalten */
+@utility num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

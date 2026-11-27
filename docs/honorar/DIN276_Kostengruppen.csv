@@ -1,0 +1,327 @@
+﻿KG;Bezeichnung;Ebene;KG Ebene 1;KG Ebene 2
+100;Grundstück;1;100;
+110;Grundstückswert;2;100;110
+120;Grundstücksnebenkosten;2;100;120
+121;Vermessungsgebühren;3;100;120
+122;Gerichtsgebühren;3;100;120
+123;Notargebühren;3;100;120
+124;Grunderwerbsteuer;3;100;120
+125;Untersuchungen;3;100;120
+126;Wertermittlungen;3;100;120
+127;Genehmigungsgebühren;3;100;120
+128;Bodenordnung;3;100;120
+129;Sonstiges zur KG 120;3;100;120
+130;Rechte Dritter;2;100;130
+131;Abfindungen;3;100;130
+132;Ablösen dinglicher Rechte;3;100;130
+139;Sonstiges zur KG 130;3;100;130
+200;Vorbereitende Maßnahmen;1;200;
+210;Herrichten;2;200;210
+211;Sicherungsmaßnahmen;3;200;210
+212;Abbruchmaßnahmen;3;200;210
+213;Altlastenbeseitigung;3;200;210
+214;Herrichten der Geländeoberfläche;3;200;210
+215;Kampfmittelräumung;3;200;210
+216;Kulturhistorische Funde;3;200;210
+219;Sonstiges zur KG 210;3;200;210
+220;Öffentliche Erschließung;2;200;220
+221;Abwasserentsorgung;3;200;220
+222;Wasserversorgung;3;200;220
+223;Gasversorgung;3;200;220
+224;Fernwärmeversorgung;3;200;220
+225;Stromversorgung;3;200;220
+226;Telekommunikation;3;200;220
+227;Verkehrserschließung;3;200;220
+228;Abfallentsorgung;3;200;220
+229;Sonstiges zur KG 220;3;200;220
+230;Nichtöffentliche Erschließung;2;200;230
+240;Ausgleichsmaßnahmen und -abgaben;2;200;240
+241;Ausgleichsmaßnahmen;3;200;240
+242;Ausgleichsabgaben;3;200;240
+249;Sonstiges zur KG 240;3;200;240
+250;Übergangsmaßnahmen;2;200;250
+251;Bauliche Maßnahmen;3;200;250
+252;Organisatorische Maßnahmen;3;200;250
+259;Sonstiges zur KG 250;3;200;250
+300;Bauwerk — Baukonstruktionen;1;300;
+310;Baugrube/Erdbau;2;300;310
+311;Herstellung;3;300;310
+312;Umschließung;3;300;310
+313;Wasserhaltung;3;300;310
+314;Vortrieb;3;300;310
+319;Sonstiges zur KG 310;3;300;310
+320;Gründung, Unterbau;2;300;320
+321;Baugrundverbesserung;3;300;320
+322;Flachgründungen und Bodenplatten;3;300;320
+323;Tiefgründungen;3;300;320
+324;Gründungsbeläge;3;300;320
+325;Abdichtungen und Bekleidungen;3;300;320
+326;Dränagen;3;300;320
+329;Sonstiges zur KG 320;3;300;320
+330;Außenwände/Vertikale Baukonstruktionen, außen;2;300;330
+331;Tragende Außenwände;3;300;330
+332;Nichttragende Außenwände;3;300;330
+333;Außenstützen;3;300;330
+334;Außenwandöffnungen;3;300;330
+335;Außenwandbekleidungen, außen;3;300;330
+336;Außenwandbekleidungen, innen;3;300;330
+337;Elementierte Außenwandkonstruktionen;3;300;330
+338;Lichtschutz zur KG 330;3;300;330
+339;Sonstiges zur KG 330;3;300;330
+340;Innenwände/Vertikale Baukonstruktionen, innen;2;300;340
+341;Tragende Innenwände;3;300;340
+342;Nichttragende Innenwände;3;300;340
+343;Innenstützen;3;300;340
+344;Innenwandöffnungen;3;300;340
+345;Innenwandbekleidungen;3;300;340
+346;Elementierte Innenwandkonstruktionen;3;300;340
+347;Lichtschutz zur KG 340;3;300;340
+349;Sonstiges zur KG 340;3;300;340
+350;Decken/Horizontale Baukonstruktionen;2;300;350
+351;Deckenkonstruktionen;3;300;350
+352;Deckenöffnungen;3;300;350
+353;Deckenbeläge;3;300;350
+354;Deckenbekleidungen;3;300;350
+355;Elementierte Deckenkonstruktionen;3;300;350
+359;Sonstiges zur KG 350;3;300;350
+360;Dächer;2;300;360
+361;Dachkonstruktionen;3;300;360
+362;Dachöffnungen;3;300;360
+363;Dachbeläge;3;300;360
+364;Dachbekleidungen;3;300;360
+365;Elementierte Dachkonstruktionen;3;300;360
+366;Lichtschutz zur KG 360;3;300;360
+369;Sonstiges zur KG 360;3;300;360
+370;Infrastrukturanlagen;2;300;370
+371;Anlagen für den Straßenverkehr;3;300;370
+372;Anlagen für den Schienenverkehr;3;300;370
+373;Anlagen für den Flugverkehr;3;300;370
+374;Anlagen des Wasserbaus;3;300;370
+375;Anlagen der Abwasserentsorgung;3;300;370
+376;Anlagen der Wasserversorgung;3;300;370
+377;Anlagen der Energie- und Informationsversorgung;3;300;370
+378;Anlagen der Abfallentsorgung;3;300;370
+379;Sonstiges zur KG 370;3;300;370
+380;Baukonstruktive Einbauten;2;300;380
+381;Allgemeine Einbauten;3;300;380
+382;Besondere Einbauten;3;300;380
+383;Landschaftsgestalterische Einbauten;3;300;380
+384;Mechanische Einbauten;3;300;380
+385;Einbauten in Konstruktionen des Ingenieurbaus;3;300;380
+386;Orientierungs- und Informationssysteme;3;300;380
+387;Schutzeinbauten;3;300;380
+389;Sonstiges zur KG 380;3;300;380
+390;Sonstige Maßnahmen für Baukonstruktionen;2;300;390
+391;Baustelleneinrichtung;3;300;390
+392;Gerüste;3;300;390
+393;Sicherungsmaßnahmen;3;300;390
+394;Abbruchmaßnahmen;3;300;390
+395;Instandsetzungen;3;300;390
+396;Materialentsorgung;3;300;390
+397;Zusätzliche Maßnahmen;3;300;390
+398;Provisorische Baukonstruktionen;3;300;390
+399;Sonstiges zur KG 390;3;300;390
+400;Bauwerk — Technische Anlagen;1;400;
+410;Abwasser-, Wasser-, Gasanlagen;2;400;410
+411;Abwasseranlagen;3;400;410
+412;Wasseranlagen;3;400;410
+413;Gasanlagen;3;400;410
+419;Sonstiges zur KG 410;3;400;410
+420;Wärmeversorgungsanlagen;2;400;420
+421;Wärmeerzeugungsanlagen;3;400;420
+422;Wärmeverteilnetze;3;400;420
+423;Raumheizflächen;3;400;420
+424;Verkehrsheizflächen;3;400;420
+429;Sonstiges zur KG 420;3;400;420
+430;Raumlufttechnische Anlagen;2;400;430
+431;Lüftungsanlagen;3;400;430
+432;Teilklimaanlagen;3;400;430
+433;Klimaanlagen;3;400;430
+434;Kälteanlagen;3;400;430
+439;Sonstiges zur KG 430;3;400;430
+440;Elektrische Anlagen;2;400;440
+441;Hoch- und Mittelspannungsanlagen;3;400;440
+442;Eigenstromversorgungsanlagen;3;400;440
+443;Niederspannungsschaltanlagen;3;400;440
+444;Niederspannungsinstallationsanlagen;3;400;440
+445;Beleuchtungsanlagen;3;400;440
+446;Blitzschutz- und Erdungsanlagen;3;400;440
+447;Fahrleitungssysteme;3;400;440
+449;Sonstiges zur KG 440;3;400;440
+450;Kommunikations-, sicherheits- und informationstechnische Anlagen;2;400;450
+451;Telekommunikationsanlagen;3;400;450
+452;Such- und Signalanlagen;3;400;450
+453;Zeitdienstanlagen;3;400;450
+454;Elektroakustische Anlagen;3;400;450
+455;Audiovisuelle Medien- und Antennenanlagen;3;400;450
+456;Gefahrenmelde- und Alarmanlagen;3;400;450
+457;Datenübertragungsnetze;3;400;450
+458;Verkehrsbeeinflussungsanlagen;3;400;450
+459;Sonstiges zur KG 450;3;400;450
+460;Förderanlagen;2;400;460
+461;Aufzugsanlagen;3;400;460
+462;Fahrtreppen, Fahrsteige;3;400;460
+463;Befahranlagen;3;400;460
+464;Transportanlagen;3;400;460
+465;Krananlagen;3;400;460
+466;Hydraulikanlagen;3;400;460
+469;Sonstiges zur KG 460;3;400;460
+470;Nutzungsspezifische und verfahrenstechnische Anlagen;2;400;470
+471;Küchentechnische Anlagen;3;400;470
+472;Wäscherei-, Reinigungs- und badetechnische Anlagen;3;400;470
+473;Medienversorgungsanlagen, Medizin- und labortechnische Anlagen;3;400;470
+474;Feuerlöschanlagen;3;400;470
+475;Prozesswärme-, kälte- und -luftanlagen;3;400;470
+476;Weitere nutzungsspezifische Anlagen;3;400;470
+477;Verfahrenstechnische Anlagen, Wasser, Abwasser und Gase;3;400;470
+478;Verfahrenstechnische Anlagen, Feststoffe, Wertstoffe und Abfälle;3;400;470
+479;Sonstiges zur KG 470;3;400;470
+480;Gebäude- und Anlagenautomation;2;400;480
+481;Automationseinrichtungen;3;400;480
+482;Schaltschränke, Automationsschwerpunkte;3;400;480
+483;Automationsmanagement;3;400;480
+484;Kabel, Leitungen und Verlegesysteme;3;400;480
+485;Datenübertragungsnetze;3;400;480
+489;Sonstiges zur KG 480;3;400;480
+490;Sonstige Maßnahmen für technische Anlagen;2;400;490
+491;Baustelleneinrichtung;3;400;490
+492;Gerüste;3;400;490
+493;Sicherungsmaßnahmen;3;400;490
+494;Abbruchmaßnahmen;3;400;490
+495;Instandsetzungen;3;400;490
+496;Materialentsorgung;3;400;490
+497;Zusätzliche Maßnahmen;3;400;490
+498;Provisorische technische Anlagen;3;400;490
+499;Sonstiges zur KG 490;3;400;490
+500;Außenanlagen und Freiflächen;1;500;
+510;Erdbau;2;500;510
+511;Herstellung;3;500;510
+512;Umschließung;3;500;510
+513;Wasserhaltung;3;500;510
+514;Vortrieb;3;500;510
+519;Sonstiges zur KG 510;3;500;510
+520;Gründung, Unterbau;2;500;520
+521;Baugrundverbesserung;3;500;520
+522;Gründungen und Bodenplatten;3;500;520
+523;Gründungsbeläge;3;500;520
+524;Abdichtungen und Bekleidungen;3;500;520
+525;Dränagen;3;500;520
+529;Sonstiges zur KG 520;3;500;520
+530;Oberbau, Deckschichten;2;500;530
+531;Wege;3;500;530
+532;Straßen;3;500;530
+533;Plätze, Höfe, Terrassen;3;500;530
+534;Stellplätze;3;500;530
+535;Sportplatzflächen;3;500;530
+536;Spielplatzflächen;3;500;530
+537;Gleisanlagen;3;500;530
+538;Flugplatzflächen;3;500;530
+539;Sonstiges zur KG 530;3;500;530
+540;Baukonstruktionen;2;500;540
+541;Einfriedungen;3;500;540
+542;Schutzkonstruktionen;3;500;540
+543;Wandkonstruktionen;3;500;540
+544;Rampen, Treppen, Tribünen;3;500;540
+545;Überdachungen;3;500;540
+546;Stege;3;500;540
+547;Kanal- und Schachtkonstruktionen;3;500;540
+548;Wasserbecken;3;500;540
+549;Sonstiges zur KG 540;3;500;540
+550;Technische Anlagen;2;500;550
+551;Abwasseranlagen;3;500;550
+552;Wasseranlagen;3;500;550
+553;Anlagen für Gase und Flüssigkeiten;3;500;550
+554;Wärmeversorgungsanlagen;3;500;550
+555;Raumlufttechnische Anlagen;3;500;550
+556;Elektrische Anlagen;3;500;550
+557;Kommunikations-, sicherheits- und informationstechnische Anlagen, Automation;3;500;550
+558;Nutzungsspezifische Anlagen;3;500;550
+559;Sonstiges zur KG 550;3;500;550
+560;Einbauten in Außenanlagen und Freiflächen;2;500;560
+561;Allgemeine Einbauten;3;500;560
+562;Besondere Einbauten;3;500;560
+563;Orientierungs- und Informationssysteme;3;500;560
+569;Sonstiges zur KG 560;3;500;560
+570;Vegetationsflächen;2;500;570
+571;Vegetationstechnische Bodenbearbeitung;3;500;570
+572;Sicherungsbauweisen;3;500;570
+573;Pflanzflächen;3;500;570
+574;Rasen- und Saatflächen;3;500;570
+579;Sonstiges zur KG 570;3;500;570
+580;Wasserflächen;2;500;580
+581;Befestigungen;3;500;580
+582;Abdichtungen;3;500;580
+583;Bepflanzungen;3;500;580
+589;Sonstiges zur KG 580;3;500;580
+590;Sonstige Maßnahmen für Außenanlagen und Freiflächen;2;500;590
+591;Baustelleneinrichtung;3;500;590
+592;Gerüste;3;500;590
+593;Sicherungsmaßnahmen;3;500;590
+594;Abbruchmaßnahmen;3;500;590
+595;Instandsetzungen;3;500;590
+596;Materialentsorgung;3;500;590
+597;Zusätzliche Maßnahmen;3;500;590
+598;Provisorische Außenanlagen und Freiflächen;3;500;590
+599;Sonstiges zur KG 590;3;500;590
+600;Ausstattung und Kunstwerke;1;600;
+610;Allgemeine Ausstattung;2;600;610
+620;Besondere Ausstattung;2;600;620
+630;Informationstechnische Ausstattung;2;600;630
+640;Künstlerische Ausstattung;2;600;640
+641;Kunstobjekte;3;600;640
+642;Künstlerische Gestaltung des Bauwerks;3;600;640
+643;Künstlerische Gestaltung der Außenanlagen und Freiflächen;3;600;640
+649;Sonstiges zur KG 640;3;600;640
+690;Sonstige Ausstattung;2;600;690
+700;Baunebenkosten;1;700;
+710;Bauherrenaufgaben;2;700;710
+711;Projektleitung;3;700;710
+712;Bedarfsplanung;3;700;710
+713;Projektsteuerung;3;700;710
+714;Sicherheits- und Gesundheitsschutzkoordination;3;700;710
+715;Vergabeverfahren;3;700;710
+719;Sonstiges zur KG 710;3;700;710
+720;Vorbereitung der Objektplanung;2;700;720
+721;Untersuchungen;3;700;720
+722;Wertermittlungen;3;700;720
+723;Städtebauliche Leistungen;3;700;720
+724;Landschaftsplanerische Leistungen;3;700;720
+725;Wettbewerbe;3;700;720
+729;Sonstiges zur KG 720;3;700;720
+730;Objektplanung;2;700;730
+731;Gebäude und Innenräume;3;700;730
+732;Freianlagen;3;700;730
+733;Ingenieurbauwerke;3;700;730
+734;Verkehrsanlagen;3;700;730
+739;Sonstiges zur KG 730;3;700;730
+740;Fachplanung;2;700;740
+741;Tragwerksplanung;3;700;740
+742;Technische Ausrüstung;3;700;740
+743;Bauphysik;3;700;740
+744;Geotechnik;3;700;740
+745;Ingenieurvermessung;3;700;740
+746;Lichttechnik, Tageslichttechnik;3;700;740
+747;Brandschutz;3;700;740
+748;Altlasten, Kampfmittel, kulturhistorische Funde;3;700;740
+749;Sonstiges zur KG 740;3;700;740
+750;Künstlerische Leistungen;2;700;750
+751;Kunstwettbewerbe;3;700;750
+752;Honorare;3;700;750
+759;Sonstiges zur KG 750;3;700;750
+760;Allgemeine Baunebenkosten;2;700;760
+761;Gutachten und Beratung;3;700;760
+762;Prüfungen, Genehmigungen, Abnahmen;3;700;760
+763;Bewirtschaftungskosten;3;700;760
+764;Bemusterungskosten;3;700;760
+765;Betriebskosten nach der Abnahme;3;700;760
+766;Versicherungen;3;700;760
+769;Sonstiges zur KG 760;3;700;760
+790;Sonstige Baunebenkosten;2;700;790
+791;Bestandsdokumentation;3;700;790
+799;Sonstiges zur KG 790;3;700;790
+800;Finanzierung;1;800;
+810;Finanzierungsnebenkosten;2;800;810
+820;Fremdkapitalzinsen;2;800;820
+830;Eigenkapitalzinsen;2;800;830
+840;Bürgschaften;2;800;840
+890;Sonstige Finanzierungskosten;2;800;890

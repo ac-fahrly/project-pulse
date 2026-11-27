@@ -1,0 +1,32 @@
+{
+  "name": "projectpulse",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.9",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @pulse/api --filter @pulse/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint . --max-warnings 0",
+    "test": "pnpm -r --workspace-concurrency=1 test",
+    "db:up": "docker compose up -d --wait db",
+    "db:down": "docker compose down",
+    "db:migrate": "pnpm --filter @pulse/db migrate",
+    "db:seed": "pnpm --filter @pulse/db seed",
+    "db:reset": "pnpm --filter @pulse/db reset",
+    "db:generate": "pnpm --filter @pulse/db generate",
+    "start": "pnpm --filter @pulse/api start",
+    "live:migrate": "ENV_FILE=.env.live pnpm --filter @pulse/db migrate",
+    "live:start": "ENV_FILE=.env.live pnpm --filter @pulse/api start",
+    "demo:html": "pnpm --filter @pulse/api exec tsx scripts/demo-snapshot.ts && pnpm --filter @pulse/web exec node scripts/build-demo.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "eslint": "9.39.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.0.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

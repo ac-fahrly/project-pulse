@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.live
+.env.production
+*.log
+.DS_Store
+coverage/
+.vite/
+demo/
+apps/web/.demo/
+apps/web/dist-demo/
+deploy/.env
+deploy/backups/

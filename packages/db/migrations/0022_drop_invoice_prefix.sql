@@ -1,0 +1,1 @@
+ALTER TABLE "tenant_options" DROP COLUMN "invoice_prefix";

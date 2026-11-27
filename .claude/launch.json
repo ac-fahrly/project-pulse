@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/alberonmulaj/.local/node/bin:/usr/bin:/bin:/usr/sbin:/sbin; cd apps/api && exec node node_modules/tsx/dist/cli.mjs watch src/server.ts"
+      ],
+      "port": 3101
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/alberonmulaj/.local/node/bin:/usr/bin:/bin:/usr/sbin:/sbin; cd apps/web && exec node node_modules/vite/bin/vite.js"
+      ],
+      "port": 5273
+    },
+    {
+      "name": "demo-html",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/alberonmulaj/.local/node/bin:/usr/bin:/bin; exec node -e \"const fs=require('fs');require('http').createServer((q,r)=>{r.setHeader('content-type','text/html; charset=utf-8');r.end(fs.readFileSync('demo/ProjectPulse-Demo.html'))}).listen(8865,'127.0.0.1')\""
+      ],
+      "port": 8865
+    },
+    {
+      "name": "live",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/alberonmulaj/.local/node/bin:/usr/bin:/bin:/usr/sbin:/sbin; cd apps/api && ENV_FILE=.env.live exec node node_modules/tsx/dist/cli.mjs src/server.ts"
+      ],
+      "port": 3300
+    }
+  ]
+}
