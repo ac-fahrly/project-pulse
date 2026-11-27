@@ -3,22 +3,20 @@ main = "src/index.ts"
 compatibility_date = "2026-11-01"
 compatibility_flags = ["nodejs_compat"]
 
-# D1-Datenbank (wird in Phase 1 angelegt: `wrangler d1 create project-pulse`).
-# Nach Erzeugung id und preview_database_id eintragen.
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "project-pulse"
-# database_id = "TODO"
-# preview_database_id = "TODO"
+[[d1_databases]]
+binding = "DB"
+database_name = "project-pulse"
+# Nach `wrangler d1 create project-pulse` die id und preview_database_id eintragen:
+database_id = "TODO"
+preview_database_id = "TODO"
 
-# Durable Object für Sessions + Login-Throttle (Phase 2).
-# [[durable_objects.bindings]]
-# name = "SESSIONS"
-# class_name = "SessionStore"
-#
-# [[migrations]]
-# tag = "v1"
-# new_classes = ["SessionStore"]
+[[durable_objects.bindings]]
+name = "SESSIONS"
+class_name = "SessionStore"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["SessionStore"]
 
 # R2 für Dokumente (Phase 9 – für MVP übersprungen).
 # [[r2_buckets]]

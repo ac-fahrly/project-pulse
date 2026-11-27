@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types"],
+    "lib": ["ES2023", "WebWorker"],
+    "paths": {
+      "@pulse/domain": ["../domain/src"],
+      "@pulse/domain/*": ["../domain/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

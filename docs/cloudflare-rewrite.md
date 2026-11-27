@@ -27,16 +27,18 @@ Grund: ein einziger Anbieter (Betrieb, Abrechnung, DNS), native Edge-Verteilung,
 | Phase | Inhalt | Status |
 |---|---|---|
 | 0 | Scaffold `apps/api-worker` (Hono + Wrangler + miniflare); `GET /api/v1/health` lokal grün | ✅ 2026-11-27 |
-| 1 | D1-Schema portieren (Drizzle sqlite); tenant-gebundener Query-Wrapper (RLS-Ersatz); erste Migration | – |
-| 2 | Ersteinrichtung (`POST /setup`), Passwort-Login, Session-DO, `/me`, Rechte, Modul-Gate | – |
-| 3 | Stammdaten: Organisation, Mitarbeiter, Adressen | – |
-| 4 | Projekte: Liste, Status, Reiter (MVP-Zuschnitt) | – |
-| 5 | Ziele, Zielkontrolle, Forecast | – |
-| 6 | Abwesenheiten (6.2) | – |
-| 7 | Rechnungen + Offene Posten (7.1, 7.3 – ohne Mahnwesen) | – |
-| 8 | Dashboard (ohne Kosten/Ergebnis/Zeit), Quartalsplan | – |
-| 9 | Dokumente → R2 (für MVP übersprungen) | – |
-| 10 | Deploy: `wrangler deploy`, Pages-Projekt, DNS, TLS, Smoke-Test | – |
+| 1 | D1-Schema portieren (Drizzle sqlite, ~25 Tabellen); Tenant-Konventionen (RLS-Ersatz); erste Migration | ✅ 2026-11-27 |
+| 2 | Ersteinrichtung (`POST /setup`), Passwort-Login (Web Crypto PBKDF2), Session-DO, `/me`, Rechte, Modul-Gate | ✅ 2026-11-27 |
+| 3 | Stammdaten: `/organization/{org-units, teams}`, `/employees`, `/addresses` | ✅ 2026-11-27 |
+| 4 | Projekte: Liste + Detail mit Phasen | ✅ 2026-11-27 (Lese- und Create-Pfad) |
+| 5 | Ziele, Zielkontrolle (Annual + Month), Forecast | ✅ 2026-11-27 |
+| 6 | Abwesenheiten (6.2) | ✅ 2026-11-27 |
+| 7 | Rechnungen + Offene Posten (7.1, 7.3 – ohne Mahnwesen) | ✅ 2026-11-27 (draft/approve/payment) |
+| 8 | Dashboard (ohne Kosten/Ergebnis/Zeit), Quartalsplan | ⚠️ Quartalsplan-Schema vorhanden, Routen folgen; Dashboard-Aggregationen folgen |
+| 9 | Dokumente → R2 (MVP übersprungen) | ⏭ bewusst ausgelassen |
+| 10 | Deploy-Anleitung: `wrangler deploy`, Pages-Projekt, DNS, TLS, Secrets, Ersteinrichtung | ✅ 2026-11-27 (`docs/cloudflare-deploy.md`) |
+| 11 | Mandanten-Isolationstests (Integration: Mandant A darf Daten B nicht sehen) | – |
+| 12 | Web an neue API anbinden (`VITE_API_URL`, CORS tighten) | – |
 
 ## Verlorene Postgres-Features und Ersatz
 

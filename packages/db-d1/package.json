@@ -1,0 +1,25 @@
+{
+  "name": "@pulse/db-d1",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema/index.ts",
+    "./tenant": "./src/tenant-db.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@pulse/domain": "workspace:*",
+    "drizzle-orm": "^0.45.4",
+    "uuidv7": "^1.0.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250601.0",
+    "drizzle-kit": "^0.31.0",
+    "typescript": "5.9.3"
+  }
+}

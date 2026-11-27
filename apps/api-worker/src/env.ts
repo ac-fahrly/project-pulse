@@ -1,6 +1,5 @@
 /**
- * Worker-Bindings und Umgebungswerte. Jede Phase hängt hier neue Bindings an
- * (D1 in Phase 1, Durable Objects in Phase 2, R2 in Phase 9).
+ * Worker-Bindings und Umgebungswerte. Weitere Bindings werden pro Phase ergänzt.
  */
 export interface Env {
   ENVIRONMENT: 'dev' | 'preview' | 'production';
@@ -11,8 +10,9 @@ export interface Env {
   SESSION_SECRET?: string;
   SETUP_TOKEN?: string;
 
-  // Bindings (schrittweise ergänzt):
-  // DB: D1Database;
-  // SESSIONS: DurableObjectNamespace;
+  // Bindings:
+  DB: D1Database;
+  SESSIONS: DurableObjectNamespace;
+  // R2 (Phase 9, MVP übersprungen):
   // DOCS: R2Bucket;
 }

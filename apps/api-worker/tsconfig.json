@@ -6,7 +6,9 @@
     "jsx": "react-jsx",
     "paths": {
       "@pulse/domain": ["../../packages/domain/src"],
-      "@pulse/domain/*": ["../../packages/domain/src/*"]
+      "@pulse/domain/*": ["../../packages/domain/src/*"],
+      "@pulse/db-d1": ["../../packages/db-d1/src"],
+      "@pulse/db-d1/*": ["../../packages/db-d1/src/*"]
     }
   },
   "include": ["src/**/*.ts"]

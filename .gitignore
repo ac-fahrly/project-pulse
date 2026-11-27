@@ -13,3 +13,4 @@ apps/web/dist-demo/
 deploy/.env
 deploy/backups/
 .wrangler/
+.dev.vars
